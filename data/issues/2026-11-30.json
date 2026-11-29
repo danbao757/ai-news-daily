@@ -1,0 +1,30 @@
+{
+  "issue": 68,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-29T16:15:39",
+  "stats": {
+    "collected": 43,
+    "duplicates": 0,
+    "analyzed": 34,
+    "blocked": 9,
+    "selected": 1,
+    "events": 1,
+    "sources": [
+      "Google News AI",
+      "Simon Willison"
+    ]
+  },
+  "lead": {
+    "title": "专家警告AI可能终结人类，Anthropic公司上市",
+    "paragraph": "今天，Simon Willison提出代码驱动的AI插图可能比专用图像模型更有用，同时Google News AI报道专家在旧金山活动上警告人工智能可能终结人类，Anthropic公司也宣布上市。",
+    "highlights": [
+      "e7555c33f2",
+      "8b6b82f76d"
+    ]
+  },
+  "headline_ids": [
+    "8b6b82f76d",
+    "e7555c33f2"
+  ],
+  "briefing_ids": []
+}
