@@ -1,0 +1,50 @@
+{
+  "issue": 69,
+  "date": "2026-12-01",
+  "generated_at": "2026-11-30T20:15:51",
+  "stats": {
+    "collected": 74,
+    "duplicates": 0,
+    "analyzed": 65,
+    "blocked": 9,
+    "selected": 6,
+    "events": 2,
+    "sources": [
+      "GitHub Blog",
+      "Hacker News",
+      "HuggingFace Blog",
+      "MIT Tech Review",
+      "Simon Willison",
+      "TechCrunch AI",
+      "The Decoder",
+      "YT Matt Wolfe"
+    ]
+  },
+  "lead": {
+    "title": "OpenAI 声明拒绝超级智能",
+    "paragraph": "OpenAI 表明宁愿放弃超级智能的发展，也不愿失去对人类未来控制权的担忧。同时，Anthropic 暂停模型发布并转移员工至安全团队，Amodei 推动人工智能立法，Supabase 发布智能体功能，以及AI在预测建筑和桥梁坍塌等领域取得进展。",
+    "highlights": [
+      "eb0fad5dca",
+      "4c309fc416",
+      "ed291d18fa",
+      "80ee505f24",
+      "83b28f1b45"
+    ]
+  },
+  "headline_ids": [
+    "eb0fad5dca",
+    "4c309fc416",
+    "ed291d18fa"
+  ],
+  "briefing_ids": [
+    "80ee505f24",
+    "83b28f1b45",
+    "5f7e63feb7",
+    "dc902ab0ee",
+    "3032eb2f1a",
+    "c14e84e29b",
+    "5ef5a78ad3",
+    "359d91d616",
+    "ce156a41a2"
+  ]
+}
