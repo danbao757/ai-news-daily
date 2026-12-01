@@ -1,0 +1,51 @@
+{
+  "issue": 70,
+  "date": "2026-12-02",
+  "generated_at": "2026-12-01T18:11:05",
+  "stats": {
+    "collected": 78,
+    "duplicates": 4,
+    "analyzed": 66,
+    "blocked": 8,
+    "selected": 6,
+    "events": 5,
+    "sources": [
+      "DeepMind Blog",
+      "Ethan Mollick",
+      "HuggingFace Blog",
+      "MIT Tech Review",
+      "OpenAI News",
+      "Simon Willison",
+      "TechCrunch AI",
+      "The Decoder",
+      "YT DeepMind",
+      "量子位"
+    ]
+  },
+  "lead": {
+    "title": "OpenAI 警告 AI 加密突破风险",
+    "paragraph": "今日AI动态中，OpenAI发出警告，指出AI加密突破可能引发互联网崩溃，同时Anthropic模型在密码学领域取得突破性进展。此外，亚马逊发布首个开放权重模型Ergo，旨在保护企业数据安全。",
+    "highlights": [
+      "0114ed070d",
+      "bd0ad0ab08",
+      "34c5bbb61c"
+    ]
+  },
+  "headline_ids": [
+    "4fca3bdd09",
+    "0114ed070d",
+    "39bd7f2571"
+  ],
+  "briefing_ids": [
+    "bd0ad0ab08",
+    "574d73863e",
+    "0c7579f326",
+    "34c5bbb61c",
+    "8ce253a3f8",
+    "1aac4b3cae",
+    "84c55c0383",
+    "c1c99eba9b",
+    "64c64f6e04",
+    "1896c9221e"
+  ]
+}
