@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T21:40:39",
+  "events": [
+    {
+      "id": "e472e764eb8",
+      "title_zh": "OpenAI推出ChatGPT Plus Dots功能",
+      "digest_zh": "ChatGPT Plus全球推出Dots功能，提供主动式助手，可处理日常任务，跨应用工作，并在家庭和工作场合提供帮助。",
+      "representative_id": "472e764eb8",
+      "member_ids": [
+        "472e764eb8",
+        "073df83ef7"
+      ],
+      "member_urls": [
+        "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+        "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+      ],
+      "sources": [
+        "OpenAI News",
+        "TechCrunch AI"
+      ],
+      "source_count": 2,
+      "score_max": 32,
+      "continued_from": null,
+      "first_seen": "2026-12-03",
+      "latest_published_at": "2026-12-02T22:35+08:00"
+    },
+    {
+      "id": "e7157adca3f",
+      "title_zh": "多家公司发布AI相关产品或模型",
+      "digest_zh": "亚马逊发布了 Ergo，一个1.1T参数的开放权重MoE模型，具有55B个活跃参数和1M个令牌的上下文，专为智能体编码构建。它在DeepSWE上得分为74.2%，可在Bedrock或自托管vLLM和SGLang上运行。",
+      "representative_id": "7157adca3f",
+      "member_ids": [
+        "7a3c69bfe2",
+        "fb7fda1213",
+        "b8d920698c",
+        "2fd80dc5c6",
+        "7157adca3f"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+        "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+        "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+        "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/"
+      ],
+      "sources": [
+        "MarkTechPost",
+        "TechCrunch AI",
+        "The Decoder"
+      ],
+      "source_count": 3,
+      "score_max": 70,
+      "continued_from": null,
+      "first_seen": "2026-12-03",
+      "latest_published_at": "2026-12-02T22:43+08:00"
+    },
+    {
+      "id": "e21f5f11b89",
+      "title_zh": "Google发布实时音频模型Gemini 4 Live",
+      "digest_zh": "谷歌发布 Gemini 4 Live 和 Gemini 4 Live Translate 模型，大幅降低实时交互延迟，提升语音对话与实时翻译的自然度，新增 2000 多个预设生产级语音。",
+      "representative_id": "21f5f11b89",
+      "member_ids": [
+        "72689dc73b",
+        "291160505e",
+        "21f5f11b89"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+        "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+        "https://www.ithome.com/1/036/051.htm"
+      ],
+      "sources": [
+        "Ars Technica",
+        "IT之家",
+        "The Decoder"
+      ],
+      "source_count": 3,
+      "score_max": 70,
+      "continued_from": null,
+      "first_seen": "2026-12-03",
+      "latest_published_at": "2026-12-03T03:43+08:00"
+    },
+    {
+      "id": "ec876f261e2",
+      "title_zh": "Meta推出Muse Charm便携式AI设备",
+      "digest_zh": "一名韩国Claude用户在聊天中开玩笑说要轰炸Anthropic总部，引发FBI介入和警方战术部队出动。这起威胁最终证明是一个玩笑。此事件与美国发生的类似案例凸显了AI提供商在监控数百万人类与AI对话时面临的困境。",
+      "representative_id": "c876f261e2",
+      "member_ids": [
+        "25611e0517",
+        "c876f261e2"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+        "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/"
+      ],
+      "sources": [
+        "The Decoder"
+      ],
+      "source_count": 1,
+      "score_max": 37,
+      "continued_from": null,
+      "first_seen": "2026-12-03",
+      "latest_published_at": "2026-12-02T20:43+08:00"
+    },
+    {
+      "id": "e4dbdfaaab6",
+      "title_zh": "Perplexity捕获AI黑客",
+      "digest_zh": "针对 Perplexity 的网络攻击使用开源工具 Cairn 进行，与广泛使用的 Artex 黑客工具类似。",
+      "representative_id": "4dbdfaaab6",
+      "member_ids": [
+        "4dbdfaaab6",
+        "36aa739aeb"
+      ],
+      "member_urls": [
+        "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "https://www.msn.com/en-us/news/other/ar-AA2ixkub"
+      ],
+      "sources": [
+        "Hacker News",
+        "TechCrunch AI"
+      ],
+      "source_count": 2,
+      "score_max": 40,
+      "continued_from": null,
+      "first_seen": "2026-12-03",
+      "latest_published_at": "2026-12-03T03:29+08:00"
+    },
+    {
+      "id": "e310af6d930",
+      "title_zh": "AI相关新闻和观点",
+      "digest_zh": "国家安全局敦促加快加密升级，因为AI技术的发现增加了安全风险。",
+      "representative_id": "a023b30f35",
+      "member_ids": [
+        "757b735753",
+        "3efd07687f",
+        "6fcc2b12d4",
+        "68245db7f2",
+        "1f772fa6d8",
+        "0c7259eb8d",
+        "a023b30f35",
+        "fd1d451f37"
+      ],
+      "member_urls": [
+        "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb1JEelRLbnV4eXdteUJZOFVPcHJnZm1kSENHdGswWTF2ZnRsTHBlemFSajE4c2psTDFvTk9UeXJjTk1KdngxNFdoYmRBX0N3WTJlc2ZHd0FUeDRzMUJfOFNZaERmeFVUTldZUlpkWXJla0pjWWNQQkN0NFJKM3M3Z1lEaktET0huTGpIN01lYnU2QmVsejNyZ093OHE2RkRsTWtaazNHZVY3d2VMTDUybk14OWp5cWx6UXpLUkVQYU96NTg?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXU0bnNDbE9xdXpGZU5IaTJpUXd6azg3TFRVM1VWMkZzV09OY1NicGZwRFlYd1A4dGlrN29tbDhldWxDcnJJcEptX1NYWkp2WmU0VERUOFk5emhJOV9Rbk5LYVc3Unp5V3YyM2ctellZT0dCbWJXQ3VwZHl4Tzh2MEFTMHpLOWNYU2lmSjc5Y09sMk1FM28wTUJrZFM0a0RGZEdqOEowVnZUd9IBrwFBVV95cUxOOTN1MHpkWUM3VVVTcEMzZ1RSLXJYTVliUFY3eHFac29WLTR0RlUyTWVGNnhabkJSSFJVYXJYRHZPdVdQV05KdmM4TS1XZ19uRE1Gck95M1ZSejBYUEd1SWJuMjdwcEZtbkIzeXpCNnpoeS1fYjhHTjVXczQ2bGhIYXhxVndaalNkeDk1d0JIVU1Cam1mcy0tYjdtYlFpN2w4QzJiM01kNHhJbFlqd0tR?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWnR4VDVwTjFyU0Jxb1AxSDBsT2tQUFNuYmVuWlJQQl9WcFBScDN0SmZETUxjZkxJZUJYVUxjUnM5a3JSek5rOE9vNi04R2tqM1M0XzhsOHFKQWZZUGtZS3BxTVJWVE51aTg1ZmJxRzdkb3JnOTNhTnotNmJtYTFFdHdidXFGWkplTHBoRlRkREMwRnlpYWJJejRn?oc=5",
+        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYkNfRmNiaFNsZ1M1VHhpRHM3N0M2X2U5VE1nMU81X0lkVHBlZ1Y5NTliV0t2VTZyei1VQzRUUlhRZnlfQjV0OGUzMGN4ZG9IbGNvNVdFZXlHWVRfc2IxYU1wdVBoRDd5QUZUcTEwTnMxdWc1MUFHM21JbGZyQ3dnaHBmY0NlWWpNNWlTMEZTTkFoSy1aMVJvdDVXdmlJMldsUm1hcTRhMG14WHJWR2pua0g4dnlidWdza21EMVZxRHllZFhtNUlZX0I0dzdoZWhjekR6WG9wRTZQcmlidDBj?oc=5",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR3VGOHo5V0lRNmkxRTFEbUZ5ZkpnclBDc2lQZVBtRTdvZlpDM3BFRmVJdGctM2JoY2RidEFyX1piRUF0YTlJQXZMa2JUZVc0R0F0MmU4RjlFSmpYX3pTbThXS3BqelltdGNFaWJCdGdTUjlSLW1fU0NwUm1EZzluTlpWZnFGazJkQTN2VnN6ZExYbFh1SHI3cENSQlljR0dXclVoYzFob3NXM1pvdzRsam9IVllmT2JrM0llWDB6Z3lYWjQ?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YaFVwZEwwd3lEQ1VRZUwxVlFQcU1ZcnU4UHU2NGVrX3p2RzVMSHQ3OUdJUFR1NmxTVDUyQnhBbms4QmhBclJBUXM3emtTaVlGNU1VYzNQR1pHWmp4VTN1U2JCMGFNYnlkYVRITzZQWGJxWmpaUDhQUFRaNVlNbzTSAYQBQVVfeXFMTmZsWTQtZUlHeUt2STZwLUs4YmltcTVBWGQ0NlBMdDVVYVlIblh0VTROTENrUjlxSEgxRHJ6N0VLaW9LUXhLY2RHUHVaakMyUUJZbG9sWEVXQVpKSU56R00wS2hkR1ZVMG5OcmthT1NyWVZOS3dMS0hhZFJzNnZBbVEtZFE4?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN2RKenppQ09uN3ZPQnNuSTluMHdYU3h1Z1RZOHVIWHhRSHNpNHBBS2Vvd1RySXJBZWR4MDE5elNsZVNRMHM4cUp2Rjg3MUNOZ210czRsdjQ0R290Q0lqX3Zqc2VPemYyV2ktcXZ0M1pycU9CSXE5d0FFOFBCSFJmWl9NX2x1emVqUnFwelFFWGtqU1FYdWVyUkhNUTNza0lBSE1KY25jeXJpUQ?oc=5"
+      ],
+      "sources": [
+        "Google News AI",
+        "TechCrunch AI"
+      ],
+      "source_count": 2,
+      "score_max": 65,
+      "continued_from": "2026-12-02",
+      "first_seen": "2026-12-02",
+      "latest_published_at": "2026-12-03T05:20+08:00"
+    },
+    {
+      "id": "e310af6d930",
+      "title_zh": "AI技术和伦理讨论",
+      "digest_zh": "Instagram表示，可能被误认为真实照片的AI生成内容需要披露AI信息。",
+      "representative_id": "757639fcc2",
+      "member_ids": [
+        "63473067b9",
+        "757639fcc2",
+        "de23576704",
+        "8aac28745f",
+        "ba3b08d279",
+        "aaac71966c",
+        "18bf94fcba",
+        "0685f416d2",
+        "5124a3a671"
+      ],
+      "member_urls": [
+        "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+        "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+        "https://www.dwarkesh.com/p/no-internal-external-gap",
+        "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+        "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "https://anil.recoil.org/notes/ai-prepping",
+        "https://pryzmera.com/",
+        "https://gamemaker.io/en/blog/gamemaker-ai-contributions"
+      ],
+      "sources": [
+        "Hacker News",
+        "TechCrunch AI"
+      ],
+      "source_count": 2,
+      "score_max": 40,
+      "continued_from": "2026-12-02",
+      "first_seen": "2026-12-02",
+      "latest_published_at": "2026-12-03T04:28+08:00"
+    },
+    {
+      "id": "e4dbb5820bd",
+      "title_zh": "AI行业动态和新闻汇总",
+      "digest_zh": "Igor Babuschkin与Elon Musk共同创立了xAI并帮助构建了Grok，现在他正在为那些资金增长且拥有大量客户数据的创始人构建River AI。River AI已筹集超过10亿美元，并实现了1亿美元的年度经常性收入。",
+      "representative_id": "7fa2cb79fb",
+      "member_ids": [
+        "22c7385d54",
+        "345d785fbc",
+        "6391efac9d",
+        "c48c4db53a",
+        "d292556e56",
+        "0277b0e1e8",
+        "62ed0fc5b4",
+        "7fa2cb79fb"
+      ],
+      "member_urls": [
+        "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+        "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/",
+        "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/",
+        "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
+        "https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion/",
+        "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/",
+        "https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/",
+        "https://www.youtube.com/watch?v=78uR65ljtUU"
+      ],
+      "sources": [
+        "MIT Tech Review",
+        "MarkTechPost",
+        "YT Matt Wolfe"
+      ],
+      "source_count": 3,
+      "score_max": 70,
+      "continued_from": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "latest_published_at": "2026-12-03T04:27+08:00"
+    },
+    {
+      "id": "e4fca3bdd09",
+      "title_zh": "AI技术新闻和行业动态",
+      "digest_zh": "清华系具身大脑公司千诀 PoliAct 在 LADDER-Lite 榜单上取得了优异成绩，跑通了具身第三条路，展示了具身智能领域的最新进展。",
+      "representative_id": "3a1a4d0318",
+      "member_ids": [
+        "12968c66a4",
+        "3a1a4d0318",
+        "5cffd59117",
+        "7e8670fa0b",
+        "c09c42aeda",
+        "3135ce6c81",
+        "4439372bed"
+      ],
+      "member_urls": [
+        "https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html",
+        "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
+        "https://www.leiphone.com/category/industrynews/pFw8yy0M72dmUT0Q.html",
+        "https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html",
+        "https://www.leiphone.com/category/industrynews/NJycJYd2vgVJZsAz.html",
+        "https://www.leiphone.com/category/private/SFWoU0Ojav7q87zk.html",
+        "https://www.leiphone.com/category/private/UboslrC1S5X6Hrfq.html"
+      ],
+      "sources": [
+        "雷锋网"
+      ],
+      "source_count": 1,
+      "score_max": 62,
+      "continued_from": "2026-12-02",
+      "first_seen": "2026-12-02",
+      "latest_published_at": "2026-12-03T02:08+08:00"
+    },
+    {
+      "id": "efb32827333",
+      "title_zh": "AI公司新闻和动态",
+      "digest_zh": "「云计算一哥」发布首个开源大模型，参数达万亿，速度2200 Token/s。",
+      "representative_id": "792c999d46",
+      "member_ids": [
+        "792c999d46",
+        "a949aabcd4",
+        "813b17878a",
+        "45c1bbf9ab"
+      ],
+      "member_urls": [
+        "https://www.qbitai.com/2026/12/514404.html",
+        "https://www.qbitai.com/2026/12/514400.html",
+        "https://www.qbitai.com/2026/12/514391.html",
+        "https://www.qbitai.com/2026/12/514331.html"
+      ],
+      "sources": [
+        "量子位"
+      ],
+      "source_count": 1,
+      "score_max": 42,
+      "continued_from": "2026-12-02",
+      "first_seen": "2026-12-02",
+      "latest_published_at": "2026-12-02T14:22+08:00"
+    }
+  ]
+}

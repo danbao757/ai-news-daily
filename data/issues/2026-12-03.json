@@ -1,0 +1,48 @@
+{
+  "issue": 71,
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T21:40:39",
+  "stats": {
+    "collected": 74,
+    "duplicates": 0,
+    "analyzed": 66,
+    "blocked": 8,
+    "selected": 6,
+    "events": 7,
+    "sources": [
+      "Google News AI",
+      "IT之家",
+      "MarkTechPost",
+      "Simon Willison",
+      "The Decoder",
+      "YT Matt Wolfe",
+      "量子位",
+      "雷锋网"
+    ]
+  },
+  "lead": {
+    "title": "DeepMind发布Cellgemma模型，预测药物和免疫信号影响细胞行为",
+    "paragraph": "DeepMind近日发布了Cellgemma模型，该模型能够预测药物和免疫信号如何影响细胞行为，为药物研发和免疫学研究提供了新的工具。同时，欧盟AI脱衣禁令正式生效，违规最高罚款可达3500万欧元或年营业额的7%，标志着对AI伦理监管的加强。",
+    "highlights": [
+      "2b610145c9",
+      "46c382f641"
+    ]
+  },
+  "headline_ids": [
+    "2b610145c9",
+    "65d50cc0e2",
+    "7157adca3f"
+  ],
+  "briefing_ids": [
+    "7fa2cb79fb",
+    "21f5f11b89",
+    "46c382f641",
+    "a023b30f35",
+    "3a1a4d0318",
+    "14d0c24378",
+    "d14cd1248c",
+    "792c999d46",
+    "888c70495b",
+    "deba78a17d"
+  ]
+}
