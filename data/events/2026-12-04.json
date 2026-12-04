@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T01:10:02",
+  "events": [
+    {
+      "id": "ecf4c73d793",
+      "title_zh": "OpenAI动态",
+      "digest_zh": "Intuit与OpenAI合作开发NightFalcon，结合Intuit的商业背景和OpenAI的网络安全能力，以自动化调查并指导修复措施。",
+      "representative_id": "cf4c73d793",
+      "member_ids": [
+        "cf4c73d793",
+        "a48834fbe0",
+        "82e96dbef6",
+        "8b4d9464aa"
+      ],
+      "member_urls": [
+        "https://openai.com/business/customer-stories/intuit",
+        "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+        "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+        "https://maccus.fr/en/icecat-openai-lawsuit/"
+      ],
+      "sources": [
+        "Hacker News",
+        "OpenAI News",
+        "The Decoder"
+      ],
+      "source_count": 3,
+      "score_max": 52,
+      "continued_from": null,
+      "first_seen": "2026-12-04",
+      "latest_published_at": "2026-12-04T04:52+08:00"
+    },
+    {
+      "id": "ec794660dc5",
+      "title_zh": "AI模型和技术更新",
+      "digest_zh": "Molmo 3模型引入了3D理解和定位功能，旨在提升开放视觉-语言模型的能力。",
+      "representative_id": "c794660dc5",
+      "member_ids": [
+        "66a22631f3",
+        "c794660dc5",
+        "89c5d2b005",
+        "70661a9259"
+      ],
+      "member_urls": [
+        "https://openai.com/business/customer-stories/pillsbury",
+        "https://huggingface.co/blog/allenai/molmo3",
+        "https://huggingface.co/blog/qvac/visionpsy2-blog",
+        "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/"
+      ],
+      "sources": [
+        "HuggingFace Blog",
+        "MarkTechPost",
+        "OpenAI News"
+      ],
+      "source_count": 3,
+      "score_max": 62,
+      "continued_from": null,
+      "first_seen": "2026-12-04",
+      "latest_published_at": "2026-12-03T23:55+08:00"
+    },
+    {
+      "id": "ec2ec78321f",
+      "title_zh": "AI行业新闻和观点",
+      "digest_zh": "DeepMind播客中，Hannah Fry教授与AGI经济学主任Alex Imas讨论AI如何改变工作、收入和经济增长。Alex分析了目前的研究结果，包括生产力增长为何需要时间传播、初级职位的变化以及AGI可能对工作和收入产生的影响。他还分享了对有助于广泛分配收益的经济政策的看法。",
+      "representative_id": "c2ec78321f",
+      "member_ids": [
+        "c2ec78321f",
+        "6d9a506381",
+        "cd51895401",
+        "0b008bec0f",
+        "e6c793b38b",
+        "3a06e2b246",
+        "f87e4b7932",
+        "179f3baca0",
+        "67e1399c1f",
+        "9f8537e680",
+        "2d8d1972c9",
+        "df80ee5f66"
+      ],
+      "member_urls": [
+        "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+        "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+        "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+        "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+        "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+        "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+        "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+        "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+        "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+        "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+        "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
+        "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/"
+      ],
+      "sources": [
+        "Ars Technica",
+        "MIT Tech Review",
+        "MarkTechPost",
+        "TechCrunch AI",
+        "The Decoder",
+        "YT DeepMind"
+      ],
+      "source_count": 6,
+      "score_max": 70,
+      "continued_from": null,
+      "first_seen": "2026-12-04",
+      "latest_published_at": "2026-12-04T05:38+08:00"
+    },
+    {
+      "id": "ef7a2981c92",
+      "title_zh": "AI相关新闻和观点",
+      "digest_zh": "AI技术能够识别空气中是否存在抗抑郁药的迹象。",
+      "representative_id": "f7a2981c92",
+      "member_ids": [
+        "7b3f4e6407",
+        "3ea01cddde",
+        "6c4f2c71b3",
+        "f7a2981c92",
+        "b2a48c2abc",
+        "a50234356e",
+        "9e52836a77",
+        "3750e60e3f"
+      ],
+      "member_urls": [
+        "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XYlhmOW1uR3RXSHoyY2ROeUxZUmxjZkstTS00Um9McFA3d1h0SnB5cWNqX19lUHo5bUNfZTkwMzdFUTk3eEx1dzlpQzF4UFNrRnJkS01sRGs?oc=5",
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUcG1kT3czdXhUNWMzU2hXcWRUT2dZQ1N5ZHBwNVFPLWVPYXE1eVNveUZ6UDN5Ti1FTlR0MzZnb2VqaDVLQkVwY252OWNidmJjYTg0XzJlTVdaNHFIdU01NjJ1OUlOM094TWdkQlJGTkE?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qWVEzX2N2OFVzOVliLVpIRHlRUWZsYUh6Nlp3TWpVd2lrZmFyUXRaUDIySzFwNzVKVkw4SEcydjYxcXl1dHZScFZlVWx1TVFJZWtfVUZXZWF4bS1YdmZORzdQdlhjQk1weldoclktRDFzUWhEN2dLZ2dB?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE40eE5DOUpKZXo1emFKRV9VX1hBTUFXczF3MVpHcHVSZUU5eHdSTWRuMjJWMDVJUWZwdmhJZWxFVkRmNmVWbjdIU19BLVRuUXVJYUV1UEFfNkhGS21QcGJpbjV2aTBUbHJrZjdFU0gtVdIBdEFVX3lxTE1OczdSQkVPQWg2bC0ySzgtWmY0YmFoamJfamEwWkJMNjFFQ3BnSnQ4ZU5kdlZPbkJIV3ByZWZERjRPQjhVQUpNWWJ6dW9yZ0d0U1Uta3BoaHB2ZlNkYVdaelRTekNDV3RWQ1NHMUVpXzZlYWQ0?oc=5",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQajlwLXJkNWdMZUJqaXZVSEdZdjl6enJGQkxRVXppRl90Y3dsUTY3Y2FxT2FXU2NTSzE0djRrRUpmZkxJaXlqUFVYN0Z0aHZKSmFqLXdiSWJ2V3FFNGJSUUFJdmFJZXFsTG44cDlnRUtSQ0pMX2M4TmhyTFJSaVpWVVhqSVdNOTZieVoyWkxCOGNQZXdUamtnWVNxR3BYTjBaVVNJX0Z5c3g2WS1JVjg3NGJXYl9FcGxjdk1PM0dpamo?oc=5",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yelhiU0tEMV9LTEJpVFhDT2JSdVhDZWtUXzFodmg3TVVNbUg2VWVZN191Vm00eWZUWlJDdEFENFVtN3hzdjRQQ1dHdVRGSE9VMnFIWGdKdjhhZG9Gb0pHa2xfMUp6Ny11ZWc?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NbDJQbEw1TU5MSW9mZncxd1BMdk5TU2d0WHZXSng3eG5UNDMxTUd3djdSRWpfaTZqNExfNzYwYXFNQl85eEVadXNiZmRMUFZSUng0S1lRUHlQR0dRemw4ekt1WFB3SE9CaG83aVVvcmhqWFhtWlU5REFBTl8?oc=5"
+      ],
+      "sources": [
+        "Google News AI",
+        "TechCrunch AI"
+      ],
+      "source_count": 2,
+      "score_max": 45,
+      "continued_from": null,
+      "first_seen": "2026-12-04",
+      "latest_published_at": "2026-12-04T08:10+08:00"
+    },
+    {
+      "id": "eec02305e0a",
+      "title_zh": "多领域AI新闻和动态",
+      "digest_zh": "我们通过静态评估、训练和部署期间的监控以及对抗性审计来衡量对齐度。我们解释了每种方法可以揭示的内容以及其不足之处。",
+      "representative_id": "ec02305e0a",
+      "member_ids": [
+        "ec02305e0a",
+        "63a1540504",
+        "f15f71e32a",
+        "f1e3b90038",
+        "6749498c72",
+        "60c4674200",
+        "157dc7ef05",
+        "386f9e1a00",
+        "dae57ab1aa",
+        "615528d77a",
+        "b7d49b4f78",
+        "7d7be16324",
+        "06bbda4d4c",
+        "4d79e70777",
+        "50827b6c8d",
+        "2628c935a6",
+        "c69e3aa749",
+        "0868633a70",
+        "55e0b5a6e0",
+        "af0a43dce1"
+      ],
+      "member_urls": [
+        "https://openai.com/index/how-we-measure-alignment",
+        "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+        "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+        "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+        "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+        "https://bfl.ai/blog/flux-3-1",
+        "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+        "https://github.com/MiniMax-AI/MiniMax-M4",
+        "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
+        "https://mistral.ai/news/mistral-crash-dynamics/",
+        "https://github.com/hyscaler/HyScribe",
+        "https://www.qbitai.com/2026/12/514860.html",
+        "https://www.qbitai.com/2026/12/514845.html",
+        "https://www.qbitai.com/2026/12/514773.html",
+        "https://www.qbitai.com/2026/12/514731.html",
+        "https://www.qbitai.com/2026/12/514561.html",
+        "https://www.qbitai.com/2026/12/514545.html",
+        "https://www.leiphone.com/category/zaobao/H7YrHIpu2DioWTLG.html",
+        "https://www.ithome.com/1/036/708.htm",
+        "https://www.ithome.com/1/036/709.htm"
+      ],
+      "sources": [
+        "Hacker News",
+        "IT之家",
+        "OpenAI News",
+        "Simon Willison",
+        "量子位",
+        "雷锋网"
+      ],
+      "source_count": 6,
+      "score_max": 70,
+      "continued_from": null,
+      "first_seen": "2026-12-04",
+      "latest_published_at": "2026-12-04T08:11+08:00"
+    }
+  ]
+}

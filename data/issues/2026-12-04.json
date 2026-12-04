@@ -1,0 +1,39 @@
+{
+  "issue": 72,
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T01:10:02",
+  "stats": {
+    "collected": 65,
+    "duplicates": 0,
+    "analyzed": 48,
+    "blocked": 17,
+    "selected": 3,
+    "events": 5,
+    "sources": [
+      "Google News AI",
+      "MarkTechPost",
+      "Simon Willison",
+      "The Decoder"
+    ]
+  },
+  "lead": {
+    "title": "科技巨头呼吁转向后量子加密标准",
+    "paragraph": "Cloudflare宣布将量子安全加密推广至2027年，同时科技巨头联合呼吁转向后量子加密标准。AI2发布MolmoWeb 2，OpenAI的新模型在识别测试和调整答案方面表现出色，AI甚至能从空气中判断某人是否服用抗抑郁药。",
+    "highlights": [
+      "f1e3b90038",
+      "cd51895401",
+      "70661a9259",
+      "82e96dbef6",
+      "f7a2981c92"
+    ]
+  },
+  "headline_ids": [
+    "cd51895401",
+    "f1e3b90038",
+    "70661a9259"
+  ],
+  "briefing_ids": [
+    "82e96dbef6",
+    "f7a2981c92"
+  ]
+}
