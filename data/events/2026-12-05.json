@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-04T16:34:26",
+  "events": [
+    {
+      "id": "e9d20888656",
+      "title_zh": "OpenAI和阿里云发布AI模型",
+      "digest_zh": "符合条件的加州州和地方政府机构可免费获得ChatGPT Enterprise，每人每月无平台费，使用费打五折。了解如何索取报价。",
+      "representative_id": "9d20888656",
+      "member_ids": [
+        "9d20888656",
+        "8a0d922bc9",
+        "a85eb922c3",
+        "29c0bcb090",
+        "499e7c15b6",
+        "32e73a9ebe",
+        "4f5bd0c1e5",
+        "d7c31a9336"
+      ],
+      "member_urls": [
+        "https://openai.com/index/expanding-ai-access-california-government",
+        "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+        "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+        "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+        "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+        "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+        "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      ],
+      "sources": [
+        "Hacker News",
+        "MarkTechPost",
+        "OpenAI News",
+        "The Decoder"
+      ],
+      "source_count": 4,
+      "score_max": 70,
+      "continued_from": null,
+      "first_seen": "2026-12-05",
+      "latest_published_at": "2026-12-05T00:00+08:00"
+    },
+    {
+      "id": "edbb2285f26",
+      "title_zh": "多公司发布AI产品和技术动态",
+      "digest_zh": "HuggingFace推出Qwen 4，提供设备端前沿智能功能。",
+      "representative_id": "dbb2285f26",
+      "member_ids": [
+        "dbb2285f26",
+        "dfd920e066",
+        "81df4b47cf",
+        "5c0908452c",
+        "10d5d9aeb2",
+        "63b3f7f629",
+        "4e882dc0d9",
+        "520a950a4b",
+        "3ad6cb4cab",
+        "490cd42427",
+        "479ad3fb48",
+        "6767974507",
+        "d5d9b025e9",
+        "d46e6dcbbc",
+        "b76856441d",
+        "c7b493e764",
+        "536ac8fa3e",
+        "c8a3adf806",
+        "ed5a775458"
+      ],
+      "member_urls": [
+        "https://huggingface.co/blog/qwen4",
+        "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+        "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+        "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5",
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZW9BNG9IdTZlYlk2YUpKa3hKZ3ZrbktBU3hHaWtkNmF1aGlEc3ZtUVo3MjMtY2didDB1b1RoS1o3bmtsNlhhMkdya2h6QVlQcXduNk1VZmpRV0U5SjI1NkRlQThKVnZKNTdNOGE0aTYzUjdGSEhpMUpuT2RjVXdGWTdVSFlEdE13amFFdGhvblV5X0p4b01kYnpGaktwWmJfRElpM0dVMzRHbVFFUU5BMllBSmptYXVFVnQ3cDJ2eXhiQm5ydGtIcVVsVTgtdnBMY0JGUw?oc=5",
+        "https://www.qbitai.com/2026/12/514978.html",
+        "https://www.qbitai.com/2026/12/515018.html",
+        "https://www.qbitai.com/2026/12/514935.html",
+        "https://www.qbitai.com/2026/12/514888.html",
+        "https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html",
+        "https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html",
+        "https://www.leiphone.com/category/industrynews/w6xYSxHw91tx0Ixj.html",
+        "https://www.leiphone.com/category/industrynews/7mePMhvvl0QO4BL8.html",
+        "https://www.leiphone.com/category/industrynews/dptdLMaMcUDv90dX.html",
+        "https://www.ithome.com/1/037/315.htm",
+        "https://www.leiphone.com/category/industrynews/7fKwYk54it56GKvV.html",
+        "https://www.ithome.com/1/037/313.htm",
+        "https://www.ithome.com/1/037/311.htm"
+      ],
+      "sources": [
+        "Google News AI",
+        "HuggingFace Blog",
+        "IT之家",
+        "MIT Tech Review",
+        "TechCrunch AI",
+        "The Decoder",
+        "量子位",
+        "雷锋网"
+      ],
+      "source_count": 8,
+      "score_max": 70,
+      "continued_from": null,
+      "first_seen": "2026-12-05",
+      "latest_published_at": "2026-12-05T00:02+08:00"
+    },
+    {
+      "id": "e294380d1fa",
+      "title_zh": "AI相关新闻和观点",
+      "digest_zh": "HuggingFace推出Ash模型，这是一款专为边缘计算设计的领先物理AI模型。",
+      "representative_id": "294380d1fa",
+      "member_ids": [
+        "294380d1fa",
+        "d4d2789220",
+        "7d1b4a1353",
+        "fc5efd77a1",
+        "3697347533",
+        "5383725d35",
+        "c3dcb6ea57",
+        "f49222eb17",
+        "5b14dd2f42",
+        "675bce6fb6",
+        "89df08a5f6",
+        "aee9a77e6c",
+        "f199246e99",
+        "6adc200fb4",
+        "def8fc7d9b",
+        "e374fecbba"
+      ],
+      "member_urls": [
+        "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+        "https://www.youtube.com/shorts/3fdXzARBH3s",
+        "https://www.youtube.com/watch?v=O2NZbIlHUB4",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUWlERWg4UDNOemxjVTdpOEhReFlROEVRWGp4QnF4Y2FaUTNfQ0lFNHF2dG83Ni00M1dFaDZCR0xLYUt0U1lFeGF5UFpCb1hVSTFvVlBHeHlzZTk4dWptNjJSU2xZa3pmNkNodmw5RUNvQ05IeXdzWG92QTdseFhicHRtTUZjRGU0Q0E2ekNxdm9qZFRfWW9J?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FTHdSVXhMcjFBdEhiUkxEUUhGcjFsd3FlWUY2X0tzb25VY3JZSlRaVHl2QnN6MmdLQmE5Z3dIWW9KRjFaQ05VSEdlbGx4b25nQ1lhUWNDcFcwVExXbHNxcUVXN1BfdS1ncXFJNG1iQWhFYnlYWGgtVzBR?oc=5",
+        "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SLWJneHJGd0lZM2NCQWFaX3Vlck1GdWw5Q09jQjdMWFpZVFVRRDhyVjd4ZFA0LWRsUlppYkJzeU9FMjVhMFlZbS1pMENXVUdPUnpkc0ttdjJfeDdOUWdWQmk5bWc?oc=5",
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lVjRnY3V6LVVkNkJoTWJ0VFh4RnpySHhTYkltd2xlQVowMnZNUEJ6dEFqN3RtdDVzODFiOG1VdXJCSDFIcG1ReXNUcU44Z00xNW1wRVUwRk96QVZvYkk2U3YtSGdmOHVEUUY2NkFB?oc=5",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXVCc1VUZEw2eWJabDhxaXMySmRhckExVTBvYm5SZ0MyR2FMcl9wdHJTeWRySVI5LTFOOUp4R3BlSExhdnNFbWxmem02bHJUUlpxWG1FUF9TVGlMOHpBd04wTU1YNTdGSGc5YkxwaXJOWHhyMkR1cnpjMFdGMGFQWE9vX2ZLV1E2eThHTFpkb1NxYVF0cDVuTzZlMmxHel84RmM2TGRzMA?oc=5",
+        "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+        "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+        "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+        "https://drawsolve.com/blog/building-with-ai",
+        "https://www.qbitai.com/2026/12/514926.html",
+        "https://www.qbitai.com/2026/12/514914.html"
+      ],
+      "sources": [
+        "Google News AI",
+        "Hacker News",
+        "HuggingFace Blog",
+        "The Decoder",
+        "YT DeepMind",
+        "YT Matt Wolfe",
+        "量子位"
+      ],
+      "source_count": 7,
+      "score_max": 70,
+      "continued_from": null,
+      "first_seen": "2026-12-05",
+      "latest_published_at": "2026-12-04T23:58+08:00"
+    },
+    {
+      "id": "e22ab48edd2",
+      "title_zh": "Google和Meta的AI内容政策调整",
+      "digest_zh": "Google 将从 2027 年 3 月 15 日起停止信任使用 ECDSA P-256 密钥的证书链，受影响的网站将显示全屏警告。此变化旨在加速向后量子密码学的过渡。",
+      "representative_id": "22ab48edd2",
+      "member_ids": [
+        "22ab48edd2",
+        "6ee7d21857"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+        "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/"
+      ],
+      "sources": [
+        "The Decoder"
+      ],
+      "source_count": 1,
+      "score_max": 60,
+      "continued_from": null,
+      "first_seen": "2026-12-05",
+      "latest_published_at": "2026-12-04T20:21+08:00"
+    },
+    {
+      "id": "e1d07813138",
+      "title_zh": "科技和AI在制药行业的应用",
+      "digest_zh": "国际团队竞相开发技术，使卫星能在接近地球大气层的极低地球轨道上长时间停留，利用新型推进系统收集稀薄的大气并使用它...",
+      "representative_id": "1d07813138",
+      "member_ids": [
+        "991c0bb338",
+        "1d07813138"
+      ],
+      "member_urls": [
+        "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+        "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
+      ],
+      "sources": [
+        "MIT Tech Review"
+      ],
+      "source_count": 1,
+      "score_max": 42,
+      "continued_from": null,
+      "first_seen": "2026-12-05",
+      "latest_published_at": "2026-12-04T21:10+08:00"
+    }
+  ]
+}

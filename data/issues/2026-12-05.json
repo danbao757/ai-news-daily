@@ -1,0 +1,40 @@
+{
+  "issue": 73,
+  "date": "2026-12-05",
+  "generated_at": "2026-12-04T16:34:26",
+  "stats": {
+    "collected": 72,
+    "duplicates": 14,
+    "analyzed": 48,
+    "blocked": 10,
+    "selected": 5,
+    "events": 3,
+    "sources": [
+      "Hacker News",
+      "MIT Tech Review",
+      "MarkTechPost",
+      "The Decoder",
+      "YT Matt Wolfe",
+      "量子位"
+    ]
+  },
+  "lead": {
+    "title": "腾讯发布Apexio-1.0具身智能产品",
+    "paragraph": "腾讯近日发布了Apexio-1.0具身智能产品，标志着我国在具身智能领域的重要进展。同时，阿里也发布了Qwen4-35B-A3B模型，具备1M上下文，并开放权重MoE模型。此外，Google要求网站在2027年3月前升级加密，否则将面临全屏Chrome警告。",
+    "highlights": [
+      "490cd42427",
+      "29c0bcb090",
+      "22ab48edd2"
+    ]
+  },
+  "headline_ids": [
+    "490cd42427",
+    "29c0bcb090",
+    "7d1b4a1353"
+  ],
+  "briefing_ids": [
+    "22ab48edd2",
+    "1d07813138",
+    "b3e4163dca"
+  ]
+}
