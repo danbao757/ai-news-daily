@@ -1,0 +1,32 @@
+{
+  "issue": 75,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-06T16:25:17",
+  "stats": {
+    "collected": 42,
+    "duplicates": 2,
+    "analyzed": 36,
+    "blocked": 4,
+    "selected": 2,
+    "events": 3,
+    "sources": [
+      "Simon Willison",
+      "The Decoder"
+    ]
+  },
+  "lead": {
+    "title": "OpenAI模型解决百年数学问题",
+    "paragraph": "OpenAI的研究论文显示，其模型可能解决了一个长期悬而未决的数学问题，同时OpenAI与Anthropic联合发布声明，指出互联网加密存在弱点，并推出了新的SQLite数据库数据分析AI助手Datasette Agent。",
+    "highlights": [
+      "3952a7933b",
+      "eae8be8904",
+      "3472e9852e"
+    ]
+  },
+  "headline_ids": [
+    "3952a7933b",
+    "eae8be8904",
+    "3472e9852e"
+  ],
+  "briefing_ids": []
+}

@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-06T16:25:17",
+  "events": [
+    {
+      "id": "e3472e9852e",
+      "title_zh": "Simon Willison发布Datasette相关产品",
+      "digest_zh": "Datasette Agent是Datasette的AI助手，可帮助分析SQLite数据库中的数据。演示展示了Datasette Agent与Datasette Charts的集成，包括请求助手向图表添加注释以解释可视化数据中的差距。视频使用agent.datasette.io预览实例录制，用户可使用GitHub登录（仅用于防止滥用）尝试Datasette Agent。",
+      "representative_id": "3472e9852e",
+      "member_ids": [
+        "78c9d60c21",
+        "3472e9852e"
+      ],
+      "member_urls": [
+        "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+        "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+      ],
+      "sources": [
+        "Simon Willison"
+      ],
+      "source_count": 1,
+      "score_max": 25,
+      "continued_from": null,
+      "first_seen": "2026-12-07",
+      "latest_published_at": "2026-12-06T07:57+08:00"
+    },
+    {
+      "id": "eed3ba088f2",
+      "title_zh": "AI相关新闻和观点汇总",
+      "digest_zh": "AI2使用成本仅为17.52美元构建的模拟搜索环境训练了DR Tulu 2研究智能体，在10项测试中有9项胜过使用更大参数的公开竞争者，仅在一项测试中略逊于Qwen3.5-397B模型。",
+      "representative_id": "747173fb54",
+      "member_ids": [
+        "f8907594b1",
+        "bb7cb332e6",
+        "1a3c072d28",
+        "747173fb54",
+        "e4b510f532",
+        "a7a4aabf90",
+        "58b91e16b6",
+        "65c3db1781",
+        "4067f4c792",
+        "5e3cffba6b"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+        "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+        "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+        "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+        "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+        "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+        "https://ghollbeck.github.io/claude-coke-blog/",
+        "https://oleksgorpynich.com/blog/claude-drone",
+        "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612"
+      ],
+      "sources": [
+        "Hacker News",
+        "The Decoder"
+      ],
+      "source_count": 2,
+      "score_max": 62,
+      "continued_from": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "latest_published_at": "2026-12-06T22:01+08:00"
+    },
+    {
+      "id": "eed3ba088f2",
+      "title_zh": "AI领域新闻和观点汇总",
+      "digest_zh": "OpenAI 的一个 AI 模型据说已经解决了广义庞加莱猜想，这是一个跨越一个多世纪的数学问题。",
+      "representative_id": "3952a7933b",
+      "member_ids": [
+        "5eaa5e64e0",
+        "3952a7933b",
+        "03ab832ce1",
+        "ae81766597",
+        "0bcbd69cd7",
+        "8036893920",
+        "b9e80aa011",
+        "5a7e156535",
+        "6eed9b555e",
+        "50528f1e14",
+        "87d1cf356f",
+        "ee15c5b8f7",
+        "f58608bc94",
+        "d2969712c8",
+        "5c3852cc5b"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+        "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+        "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE4tQTk0RW9LWV9Id0diTXVWdF9OUTRMWnBrTTYyRW1uWnJYV3hMajg0SDMxSXdFdlF1ZHpCT0xMMkNwT19pbzIyaGc2NEs5dHkwLVZwem51MTN0aERZb2lTaTV2bktEZXZvblpRcmVnT1l4QQ?oc=5",
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQWozV2NsMjdiMTFBTTl3bC1BSE5OTWM3XzhrU0o5dDFaaHFhbFZ3SGJfVTlQZE04QXAySnlHb2M3aTdkQXQ0N1FWX3g3QzlfRXc2RWRrLUhxd1h2bUMyNmdoUmNCVnlObjNWWFdoZk1saU4xZ2JFWXpKSkFPZjB1aHR2V1NNNTE2d3pmOGdtWk1MeFlOZEo5cE1mVVRaOGpQcFRqVTZUeWhvQUcybk1pbnJfaktoWlpKMkRIY0ZnRGJNVmdkOWRLaEpYQUNKdw?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdWdPX0pRMDJQNjBlNld4U0E4dGkyZVEzOC0xLXhlQzFOQUpPYngzWTM3TzRuc2xQbVVrNzRJQzZNamp5VXZsUWpEa1p1d3VkX0VEOE1MR3J0Uy1tQzlncnJwSy1qeWpSbFoxa0toc2wyM0NJUml4TGZSMVdiUGlvVEpBOTRlVXFuTW5RTWRGOEU?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ON0pxYjRHMkZoajRrQ2wwNU44S0dTWTU0VGZjOVFhZXI3Zm5MQnFXM2dyQzBpS1RyVEU2dmF0cFRXb0VKRi1SSE9sRTZuWnFocGoxdWpmc2p1Uy0wVWZCdEJNRlZZX3lZWGhPZHB5a0Zha2RRMEY4RE1R?oc=5",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOai1aT3dCZjBIWVdWY1NaVGNmS3M4TXZ4VnkzMlIwLWRzdVpCVTM0dTUtYXl2bU52dnhsbUxsX294TGc5ZkVlU3Rnb3lDdVlRemI1cExZTkUtbm8?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxOeFc2a1dSMXp2ZXc3WU10MTlVRW1sZGYxSS14dHNTaGtXdjBqLV9tV1kyY05DWFgza0hZdmVoNERzNEMtX19jd21RcGxZNDkxT0JPSnVNYW9Db2lDYk55NVFFdnFPYllZcC1ZWmZ3NjRzSDRGa1FWUWpjRm41UW82aThrMjJmS0xQMnZST2NCeDhmSFhHdmFkUXNOM1B1dw?oc=5",
+        "https://twitter.com/ns123abc/status/2128911006709457268",
+        "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "https://openexecutive.ai",
+        "https://www.qbitai.com/2026/12/515599.html",
+        "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+      ],
+      "sources": [
+        "Google News AI",
+        "Hacker News",
+        "MarkTechPost",
+        "TechCrunch AI",
+        "The Decoder",
+        "量子位"
+      ],
+      "source_count": 6,
+      "score_max": 75,
+      "continued_from": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "latest_published_at": "2026-12-06T23:41+08:00"
+    },
+    {
+      "id": "eeae8be8904",
+      "title_zh": "其他科技新闻",
+      "digest_zh": "OpenAI和Anthropic在测试未发布模型时发现，保护互联网的某些加密存在数学上的弱点，这些弱点始终存在，但不影响NIST的量子后标准，也不构成对公众的即时威胁。",
+      "representative_id": "eae8be8904",
+      "member_ids": [
+        "eae8be8904",
+        "ad0bab3d15",
+        "8925283b2a",
+        "b668201cf4",
+        "8cf4639962",
+        "409af35b34",
+        "18d4ddc077",
+        "f5f0aa3833",
+        "81179fc6e2"
+      ],
+      "member_urls": [
+        "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+        "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "https://www.ithome.com/1/037/794.htm",
+        "https://www.ithome.com/1/037/793.htm",
+        "https://www.ithome.com/1/037/792.htm",
+        "https://www.ithome.com/1/037/791.htm",
+        "https://www.ithome.com/1/037/787.htm",
+        "https://www.leiphone.com/category/industrynews/y0u59NAXvmIN6Ibz.html"
+      ],
+      "sources": [
+        "IT之家",
+        "Simon Willison",
+        "TechCrunch AI",
+        "雷锋网"
+      ],
+      "source_count": 4,
+      "score_max": 50,
+      "continued_from": null,
+      "first_seen": "2026-12-07",
+      "latest_published_at": "2026-12-07T00:02+08:00"
+    }
+  ]
+}
