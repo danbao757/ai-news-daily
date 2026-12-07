@@ -1,0 +1,27 @@
+{
+  "issue": 76,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-07T20:47:15",
+  "stats": {
+    "collected": 68,
+    "duplicates": 2,
+    "analyzed": 59,
+    "blocked": 7,
+    "selected": 3,
+    "events": 1,
+    "sources": [
+      "The Decoder"
+    ]
+  },
+  "lead": {
+    "title": "Cohere发布Transcribe 2，语音识别基准测试领先",
+    "paragraph": "Cohere公司今日发布了其最新的语音识别模型Transcribe 2，该模型在开放权重的语音识别基准测试中取得了领先成绩，展示了其在语音处理领域的最新进展。",
+    "highlights": [
+      "ea25a7e4b1"
+    ]
+  },
+  "headline_ids": [
+    "ea25a7e4b1"
+  ],
+  "briefing_ids": []
+}
