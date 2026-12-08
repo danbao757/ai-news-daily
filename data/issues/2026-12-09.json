@@ -1,0 +1,47 @@
+{
+  "issue": 77,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-08T19:35:05",
+  "stats": {
+    "collected": 72,
+    "duplicates": 3,
+    "analyzed": 59,
+    "blocked": 10,
+    "selected": 2,
+    "events": 7,
+    "sources": [
+      "Google News AI",
+      "IT之家",
+      "OpenAI News",
+      "Simon Willison",
+      "TechCrunch AI",
+      "The Decoder",
+      "YT DeepMind",
+      "雷锋网"
+    ]
+  },
+  "lead": {
+    "title": "Anthropic更新Claude使用政策",
+    "paragraph": "Anthropic更新了其AI模型Claude的使用政策，限制其用于破解加密方法，同时亚马逊发布了开放权重模型Amazon Ergo，提供旗舰级Coding能力，Google发布了Nano Banana 3图像模型挑战Photoshop。",
+    "highlights": [
+      "ae2745b244",
+      "0ea63a1ebb",
+      "393a7630f0"
+    ]
+  },
+  "headline_ids": [
+    "ae2745b244",
+    "ac2a038703",
+    "0ea63a1ebb"
+  ],
+  "briefing_ids": [
+    "0abba199f1",
+    "393a7630f0",
+    "2f30f696ca",
+    "a465ea7fa9",
+    "afd8ef910f",
+    "eb1cf278ef",
+    "cc87b25e86",
+    "ccbd5e3cd6"
+  ]
+}

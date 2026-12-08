@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-08T19:35:05",
+  "events": [
+    {
+      "id": "e00e8920eed",
+      "title_zh": "DeepMind发布Nano Banana 3图像模型",
+      "digest_zh": "Nano Banana 3 引入了对图像的精确创意控制功能。",
+      "representative_id": "00e8920eed",
+      "member_ids": [
+        "00e8920eed",
+        "393a7630f0",
+        "2bf5ef28f4",
+        "623145ed06"
+      ],
+      "member_urls": [
+        "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+        "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+        "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+        "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
+      ],
+      "sources": [
+        "Ars Technica",
+        "DeepMind Blog",
+        "TechCrunch AI",
+        "The Decoder"
+      ],
+      "source_count": 4,
+      "score_max": 55,
+      "continued_from": null,
+      "first_seen": "2026-12-09",
+      "latest_published_at": "2026-12-09T03:18+08:00"
+    },
+    {
+      "id": "ecc87b25e86",
+      "title_zh": "OpenAI扩展模型和专长访问",
+      "digest_zh": "Perplexity 用户使用 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务，同时其工程师用 Codex 和 Daybreak 开发软件。",
+      "representative_id": "cc87b25e86",
+      "member_ids": [
+        "cc87b25e86",
+        "9d8294588b"
+      ],
+      "member_urls": [
+        "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "https://openai.com/index/millennium-expands-openai-access"
+      ],
+      "sources": [
+        "OpenAI News"
+      ],
+      "source_count": 1,
+      "score_max": 35,
+      "continued_from": null,
+      "first_seen": "2026-12-09",
+      "latest_published_at": "2026-12-08T16:00+08:00"
+    },
+    {
+      "id": "e58b934a41f",
+      "title_zh": "HuggingFace和Anthropic更新AI工具和政策",
+      "digest_zh": "HuggingFace Hub上推出了后量子SSH，旨在提高量子计算时代的网络安全。",
+      "representative_id": "58b934a41f",
+      "member_ids": [
+        "58b934a41f",
+        "a941d232dd",
+        "0abba199f1"
+      ],
+      "member_urls": [
+        "https://huggingface.co/blog/ssh-post-quantum",
+        "https://simonwillison.net/2026/Dec/7/llm/",
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5"
+      ],
+      "sources": [
+        "Google News AI",
+        "HuggingFace Blog",
+        "Simon Willison"
+      ],
+      "source_count": 3,
+      "score_max": 60,
+      "continued_from": null,
+      "first_seen": "2026-12-09",
+      "latest_published_at": "2026-12-09T02:19+08:00"
+    },
+    {
+      "id": "eae2745b244",
+      "title_zh": "Anthropic限制AI模型使用",
+      "digest_zh": "Anthropic 更新了 Claude 的使用政策，禁止使用 Claude 开发破解广泛使用的加密方法或解决其安全依赖的数学问题。",
+      "representative_id": "ae2745b244",
+      "member_ids": [
+        "ae2745b244",
+        "353d791e9e",
+        "330596fd3a",
+        "0b5b3ee92d"
+      ],
+      "member_urls": [
+        "https://simonwillison.net/2026/Dec/8/anthropic/",
+        "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+        "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+        "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
+      ],
+      "sources": [
+        "Simon Willison",
+        "TechCrunch AI",
+        "The Decoder"
+      ],
+      "source_count": 3,
+      "score_max": 65,
+      "continued_from": null,
+      "first_seen": "2026-12-09",
+      "latest_published_at": "2026-12-09T03:17+08:00"
+    },
+    {
+      "id": "e2f30f696ca",
+      "title_zh": "AI在医疗和筹款领域的应用",
+      "digest_zh": "哈佛遗传学家David Sinclair表示，利用AI，其实验室在几周内筛选了650亿个虚拟分子以寻找抗衰老化合物，原本需要160年。",
+      "representative_id": "2f30f696ca",
+      "member_ids": [
+        "2f30f696ca",
+        "36c1e8d892",
+        "722d5b7775"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
+        "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ1JlYkNOb1AtQzY0SkpPOWtycmFxaktMNzZmREd0SmR3S3JZaFAxdlRiMlh3Vm01M0pWeFVOV183cE53dDZfTXhnRnpiSGJOTldrb2hlV01Xd2prX0xFeFpiTUhET3Bvb29tUFM3MDEzclJtSjJzbUdDOTlFUFpMRm9pMEJzZTV4UG96TWJMWG5ialA0aUl1REY5T0lOcXVDTTlKNXlma0MtdXA1MDhsZkJQUklzY1VmRzlR?oc=5"
+      ],
+      "sources": [
+        "Google News AI",
+        "The Decoder"
+      ],
+      "source_count": 2,
+      "score_max": 45,
+      "continued_from": null,
+      "first_seen": "2026-12-09",
+      "latest_published_at": "2026-12-09T02:35+08:00"
+    },
+    {
+      "id": "eeb1cf278ef",
+      "title_zh": "AI和数据中心的政策讨论",
+      "digest_zh": "中国分析师高博认为开源AI是美国技术主导的关键武器，将AI控制权交给外国玩家可能导致主权和文化认同的丧失。他还批评了德国的能源政策，并警告美国AI泡沫可能即将破裂。",
+      "representative_id": "eb1cf278ef",
+      "member_ids": [
+        "eb1cf278ef",
+        "21482773d9"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
+        "https://www.ithome.com/1/038/944.htm"
+      ],
+      "sources": [
+        "IT之家",
+        "The Decoder"
+      ],
+      "source_count": 2,
+      "score_max": 35,
+      "continued_from": null,
+      "first_seen": "2026-12-09",
+      "latest_published_at": "2026-12-08T23:32+08:00"
+    },
+    {
+      "id": "eafd8ef910f",
+      "title_zh": "Suno计划AI音乐标注和分成限制",
+      "digest_zh": "AI 音乐平台 Suno 支持YouTube限制AI音乐参与订阅分成，导致用户不满，部分用户威胁停止使用。Suno表示认同YouTube新政策，认为音乐盈利应以人类艺术才华为核心。",
+      "representative_id": "afd8ef910f",
+      "member_ids": [
+        "f818f922f5",
+        "afd8ef910f"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
+        "https://www.ithome.com/1/038/945.htm"
+      ],
+      "sources": [
+        "IT之家",
+        "The Decoder"
+      ],
+      "source_count": 2,
+      "score_max": 45,
+      "continued_from": null,
+      "first_seen": "2026-12-09",
+      "latest_published_at": "2026-12-08T23:33+08:00"
+    },
+    {
+      "id": "eccbd5e3cd6",
+      "title_zh": "AI助手和工具的发布",
+      "digest_zh": "Quiver的新应用将新闻、播客、视频和社交媒体帖子整合到一个时间轴上，利用设备上的AI帮助用户按主题过滤内容。",
+      "representative_id": "ccbd5e3cd6",
+      "member_ids": [
+        "fe45116b53",
+        "ccbd5e3cd6",
+        "e4b8938128"
+      ],
+      "member_urls": [
+        "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+        "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+        "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/"
+      ],
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "source_count": 1,
+      "score_max": 27,
+      "continued_from": null,
+      "first_seen": "2026-12-09",
+      "latest_published_at": "2026-12-09T02:04+08:00"
+    },
+    {
+      "id": "e0ea63a1ebb",
+      "title_zh": "其他AI相关新闻和观点",
+      "digest_zh": "亚马逊发布新的开放权重模型Amazon Ergo，具有1.1万亿参数，通过稀疏路由和混合注意力技术，实现高效生成速度，旨在降低复杂编程和工具调用任务的成本。",
+      "representative_id": "0ea63a1ebb",
+      "member_ids": [
+        "2856f9b624",
+        "aba798d2b8",
+        "da3a9388c8",
+        "4c304e221d",
+        "dceb9bab3c",
+        "fc9a38217f",
+        "f737dcf052",
+        "302d94af92",
+        "bfd26500ed",
+        "148b03902e",
+        "e57e32f7c1",
+        "d96c261218",
+        "bb3d53942d",
+        "88d5387b91",
+        "c76ae3362f",
+        "719fb748b2",
+        "409f0cd55d",
+        "137d5263da",
+        "71ac3d06f1",
+        "c52c54c43d",
+        "148bcaa650",
+        "f1f8b4c564",
+        "e0a193af4e",
+        "cdd6c0e9d9",
+        "21c3247203",
+        "8b982d5c88",
+        "0ea63a1ebb",
+        "8310804d16",
+        "d174a837ef",
+        "20f5f03598",
+        "105a64fa0f",
+        "3ac376fa34",
+        "67fd115007",
+        "567ca01d05"
+      ],
+      "member_urls": [
+        "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+        "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+        "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zMVkyckVWLWhQRGV2YUhfZ2hjb0l4NzJMNU5HQUxLazVSNEZHYldhaWtUYTR3bzQ0OGpmM0E4VTNQdFk3djNHRE44Y0E5dkE3Q1ZndmJ0X3NUOEVVS3YyMUxfTTFPNzVVNFhLbnlhUDBacVZheFVJ?oc=5",
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ2kwOGNBSlBUaGF3dl9IZHlqQ2lFNDk3QkI1NXVlc3hZY2dZUUE4bWxFU1RBeVV5OXdhZ2lwY2tDVkk5WXNJb05Hbll5OW1HbGw2UFVSWGRnY3hBSHpyMXFhZkRVcUl4MURHWVhmd1BlbEVwTVZSQ0Z4bTlhalgyd09UUGU?oc=5",
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLVdiOUc0VDVUemloOWN2UThVYThmV1NMMFIwS1laR3h2TDFYSUN4dVIwLWU1dFk1SUM5YldfSlVFUk02d3QzTjJJVG5qTTUzNV83T3Vocnd4Si1kbmIwdlJPZ3hEbFBFT29Ua0N5Ump1OGtDQVJDd3oycTZsVE1xd2ZoaWZRblYtRFFiQ2h6MWM3T1hib0FkTEpGejNtM1ZmMHpEUWNhZjF4LW52dEZLaTFQYTFDTThxVERNOEZxemVoMGdzN2pSeVN6X2piOTRtbXZTbQ?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxQR0tvVlZWMWFOMEhIbjhpQ21xV3N4aS1DSzlzTnNFa3Z1VmJXYlZvMzVpUW8xRjFQcGhuY001dG8tcmJHT3l1Q0tlc2tsZGlSWk93U09sejRIN3Q0RFVwMVNqZ0N4cm5iVFJ6VUJFcWZQUzlUekF5eWRBYzVLbExlbHNxX29SN0xrY3RMUUoxS3dYTE43cE9RanVJVXFtdw?oc=5",
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTNzSUQwSzRzMjFIMHR4cno0QXltU281S05mZC1rbDhMYW1Dd2JfM1VCZUVnZURseHh0dkJYaEl5bk9YQzF2X0N0eFRNLXRDcGdEUXpVLU10UXA0M2lGR3pYZW4zdmZma0I5c1UxMG9CbkZrS2Jsc3Q1TWNkN2MtVE5GdFl6VDJfNE9QUzdKQ2xjMk0zUjBGZnlrM1RPMnliRHAyaWJsc2ZCOWlja3VGUW5EWUZwa3dpZVhn?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcDkxLTZEM0kwSVhBbFdGVHMzWmY4eHB1SjhOb3RhZ2RQdEE3Ri1BVGg5VHV2UkV5LV8yZjVSNllTcWJWQ2VMU1hXamFhS2h0NWNyVUt2ZmlaS3BaUmwzcEprZmxHdUlTQ0VvLVhvY2dDemkxZDdwR0pOVmtwdkxkRXlIT0FqWlVWaEZwN1ZVT0JMUktndExwNk53Q1Q?oc=5",
+        "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+        "https://openrouter.ai/state-of-ai/2026",
+        "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "https://news.ycombinator.com/item?id=50808749",
+        "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+        "https://www.qbitai.com/2026/12/516051.html",
+        "https://www.qbitai.com/2026/12/516032.html",
+        "https://www.qbitai.com/2026/12/515992.html",
+        "https://www.qbitai.com/2026/12/515936.html",
+        "https://www.qbitai.com/2026/12/515954.html",
+        "https://www.qbitai.com/2026/12/515917.html",
+        "https://www.qbitai.com/2026/12/515914.html",
+        "https://www.youtube.com/shorts/wWvvTEZN1SU",
+        "https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html",
+        "https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html",
+        "https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html",
+        "https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html",
+        "https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html",
+        "https://www.leiphone.com/category/industrynews/xgRKQ42rqPeHDxXB.html",
+        "https://www.ithome.com/1/038/946.htm",
+        "https://www.leiphone.com/category/industrynews/twPJlZof6kkwa1kw.html",
+        "https://www.ithome.com/1/038/939.htm",
+        "https://www.ithome.com/1/038/940.htm"
+      ],
+      "sources": [
+        "Ars Technica",
+        "Google News AI",
+        "Hacker News",
+        "IT之家",
+        "MIT Tech Review",
+        "YT Matt Wolfe",
+        "量子位",
+        "雷锋网"
+      ],
+      "source_count": 8,
+      "score_max": 67,
+      "continued_from": null,
+      "first_seen": "2026-12-09",
+      "latest_published_at": "2026-12-09T03:03+08:00"
+    }
+  ]
+}
