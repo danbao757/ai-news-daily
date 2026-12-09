@@ -1,0 +1,27 @@
+{
+  "issue": 78,
+  "date": "2026-12-10",
+  "generated_at": "2026-12-09T18:07:16",
+  "stats": {
+    "collected": 73,
+    "duplicates": 4,
+    "analyzed": 63,
+    "blocked": 6,
+    "selected": 5,
+    "events": 1,
+    "sources": [
+      "Simon Willison"
+    ]
+  },
+  "lead": {
+    "title": "Earshot发布：设备端语音转文本工具",
+    "paragraph": "今日，Simon Willison的产品Earshot正式发布，这是一款专注于设备端的语音转文本工具，旨在提供更便捷的语音输入体验。",
+    "highlights": [
+      "dc10e040f6"
+    ]
+  },
+  "headline_ids": [
+    "dc10e040f6"
+  ],
+  "briefing_ids": []
+}
