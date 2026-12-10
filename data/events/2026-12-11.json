@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-10T17:21:57",
+  "events": [
+    {
+      "id": "e550e879ddd",
+      "title_zh": "OpenAI投资与合作",
+      "digest_zh": "OpenAI 和 Moonshot 正加强 ChatGPT 的安全措施，通过聊天中的警告和临时账户暂停，以帮助预防与暴力相关的伤害。",
+      "representative_id": "550e879ddd",
+      "member_ids": [
+        "6038bf24f1",
+        "26704865ba",
+        "550e879ddd"
+      ],
+      "member_urls": [
+        "https://openai.com/index/investing-in-san-francisco-housing",
+        "https://openai.com/index/honoring-human-rights-defenders",
+        "https://openai.com/index/violence-interventions-in-chatgpt"
+      ],
+      "sources": [
+        "OpenAI News"
+      ],
+      "source_count": 1,
+      "score_max": 35,
+      "continued_from": null,
+      "first_seen": "2026-12-11",
+      "latest_published_at": "2026-12-10T23:00+08:00"
+    },
+    {
+      "id": "e59e896b56e",
+      "title_zh": "DeepMind研究进展",
+      "digest_zh": "AlphaFold Kinome利用3D蛋白质结构，绘制了细胞在六种物种间传递信号的方式。",
+      "representative_id": "59e896b56e",
+      "member_ids": [
+        "2b637d4124",
+        "59e896b56e"
+      ],
+      "member_urls": [
+        "https://deepmind.google/blog/introducing-gemini-transcribe-live-1-and-gemini-transcribe-1/",
+        "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      ],
+      "sources": [
+        "DeepMind Blog"
+      ],
+      "source_count": 1,
+      "score_max": 37,
+      "continued_from": null,
+      "first_seen": "2026-12-11",
+      "latest_published_at": "2026-12-11T01:06+08:00"
+    },
+    {
+      "id": "e349bca1a08",
+      "title_zh": "HuggingFace博客更新",
+      "digest_zh": "Phonon TTS 模型现已支持包括中文在内的 15 种语言。",
+      "representative_id": "349bca1a08",
+      "member_ids": [
+        "6f38421ab6",
+        "cf110853a2",
+        "f213d469e5",
+        "349bca1a08",
+        "3b535143f8",
+        "4fd2cc89ad"
+      ],
+      "member_urls": [
+        "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+        "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "https://huggingface.co/blog/color-speech",
+        "https://huggingface.co/blog/phonon-15-languages",
+        "https://huggingface.co/blog/evaleval-eu-ai-office",
+        "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+      ],
+      "sources": [
+        "GitHub Blog",
+        "HuggingFace Blog"
+      ],
+      "source_count": 2,
+      "score_max": 32,
+      "continued_from": null,
+      "first_seen": "2026-12-11",
+      "latest_published_at": "2026-12-10T23:05+08:00"
+    },
+    {
+      "id": "e117679e4d1",
+      "title_zh": "Simon Willison博客更新",
+      "digest_zh": "datasette-llama-server是一个新的Datasette插件，使用llama-server子进程（来自llama.cpp）来提供本地模型，这些模型可以通过Datasette Agent进行提示。视频中展示了新插件运行Qwen 3.5 4B（2.7 GB）和Qwen 4 35B-A3B（58.8 GB）来探索Datasette中的数据，回答问题，甚至使用Datasette Apps构建自定义仪表板。由于这些是本地模型，一旦模型本身被加载，所有这些都可以完全离线运行。",
+      "representative_id": "117679e4d1",
+      "member_ids": [
+        "9577030bda",
+        "71ed6a6ef6",
+        "3db18b2656",
+        "117679e4d1",
+        "799ed3b92b"
+      ],
+      "member_urls": [
+        "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+        "https://simonwillison.net/2026/Dec/10/donate/",
+        "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+        "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+        "https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
+      ],
+      "sources": [
+        "Simon Willison"
+      ],
+      "source_count": 1,
+      "score_max": 40,
+      "continued_from": null,
+      "first_seen": "2026-12-11",
+      "latest_published_at": "2026-12-10T15:35+08:00"
+    },
+    {
+      "id": "ecb517d005a",
+      "title_zh": "AI领域新闻和观点汇总",
+      "digest_zh": "QVAC发布了TranscribePsy2，这是一款更精确的多语言语音识别工具，支持从手机到GPU的设备。",
+      "representative_id": "2a964702e7",
+      "member_ids": [
+        "71af6809db",
+        "19ceed84da",
+        "9ad13b658d",
+        "887b80a33c",
+        "fe718f021e",
+        "9a1b9f9a63",
+        "44aa1b86df",
+        "2a06e2adc7",
+        "631b2c99e8",
+        "29a981084b",
+        "2a964702e7",
+        "df4c6874f5",
+        "a0d5e8bba7",
+        "3452a9fe6f",
+        "888f5b9d47",
+        "8ebed5f27a",
+        "4576b4135b",
+        "e3597d00b6"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+        "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+        "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+        "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+        "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+        "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+        "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+        "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+        "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+        "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+        "https://huggingface.co/blog/qvac/transcribepsy2",
+        "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+        "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+        "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+        "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
+        "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
+        "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+        "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/"
+      ],
+      "sources": [
+        "HuggingFace Blog",
+        "MIT Tech Review",
+        "MarkTechPost",
+        "TechCrunch AI",
+        "The Decoder"
+      ],
+      "source_count": 5,
+      "score_max": 70,
+      "continued_from": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "latest_published_at": "2026-12-11T00:40+08:00"
+    },
+    {
+      "id": "e01057d6995",
+      "title_zh": "AI辅助诊断与教育应用",
+      "digest_zh": "《民主防御基金会》指出，大型人工智能公司与中国的关系可能导致失去在人工智能领域的领先地位。",
+      "representative_id": "01057d6995",
+      "member_ids": [
+        "18397b1294",
+        "e801eaa73b",
+        "e02f601681",
+        "01057d6995",
+        "ab0fa3b044",
+        "82ff733cbd",
+        "ed0e05f11f"
+      ],
+      "member_urls": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZWm0tclZYRmljTndoUmpuek5iRUJNS2RzV2ZneHQyS3F1R09rZnFFT1IxMmUyWkRES0ZuQ0pubEl6R0tYTDVuS3M2UmFVSE9KdmIySU96ZzRySTZDMDJmS0ljU0k5UUl0aGZTUFF3LWdXeG1MdnBiLXRCWFNQV0k?oc=5",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa3pnQkJuVnpsOGVjMDVfMEItREdwQjhzQ2dPbl9wS19nVVlWb1BZdHFwMG93NnMtQzF4Sm43NEh2NGd4MmpySy1ET0VMdVBrU3E2Z1ROeDZaaVhxb2JpLVRDSExrSUlTbHl6eVNtTmRTMXpCdzRjYW42MmtmaGhUQ2p5cmhncm0zdmpEMWVIR3kxbDJaamF1NFMtaVYzcFhUTWowZWUwN196dWtqN1FWNXZvejRQM1B5QU9ndkx3?oc=5",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTzNaaTRhajNVakZteGlpSkNTa0ZkNDhIMXZVM0F6N1prYTM4cEZXSXZjUC1FYzBpVDVNc2ZrSUZONXlNXzNwZkd6RmNKMUNGQ2R3LU03SWdHaDdTNnZLSWJFMDJBZDN2ZVNUVGRqUjh4YmI5dVpxWWJVUjM2akJkMzhuOWVBTFdQNmVBeDdkWlYzOG45d0oxbjZ1WW9DY0huZDl5cVpQOWpPell6cW9qdllDVU54NWROWkd5Y1pidEZ0SDF4blE?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeFowMktsQ3lSUktZLUJKUVJXTGNYQzlMb3djVnVONmNkSm9tLVNVTWd4aTJ6eGh2SXlueUxFellQVHMwdVdoLUtVZ3lHSEEyNlBSeTkwSzQyWTVxaWtVdVF1eXJnbldLVVAtbGd3TUs0SUxWaGNhWjhaUXZUdkJvTy1hT0ZLZUNQcnpaVDRVOHRuMGxWYmtkOTl6MFg?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDFGTW5sc0IyNGNZWVZqb29YU0pxNWYyOElybUJKVzYzaW9jWURMNG9rVEJkUk9YSEszLWpVNXJ3ekpGU1RrTE1IZXhGZldGSkRYeGlyMUk2ZFExWmdxZHp4NDgyVS1RZDZtQUxMRlVzVzZteGo0dVMyQzdiNnFnVldXSXNGZGZpbjhHamJwT2djT3lTZUw0SGgwR05JdXF1QTJrRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTkkyTUs1QWx2bkhpMFo2SkdZbnljTVFOQ1g1T2J0MVRkMC1BLUQ2RFcyN0xWcVdvaHdTOW5wZ1hXWFQ5UlJQMDZwd2VJRnY0REtTdjVhb3ZGZ242dGItRm4ydUF3VVNraVV3THZfWTJiRHRlcHlhTjI2VFgzZ1NNMXhRdw?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLWpNM3NUUEpSNlY5NHJFT3FBSUtuTmpMbndKcHI2clZleDFRbmpDOTE3RmFsR1hLbUFLSHdsMkFxbVoxdUE2bG0ydnNxSC1wY01POGxpVmZ1b2dBVi16WHE1d0tLblktY0pqQkd0R2Z2OHAzT2xaMGFZTWYzWHhsbWhwZFpxSEZya1VzOGdJQXhrdjBtaHd2eDdqbkY0SWF4bF9zTGVZNHBqenN6MTN2Qzh3?oc=5"
+      ],
+      "sources": [
+        "Google News AI"
+      ],
+      "source_count": 1,
+      "score_max": 40,
+      "continued_from": null,
+      "first_seen": "2026-12-11",
+      "latest_published_at": "2026-12-11T01:11+08:00"
+    },
+    {
+      "id": "e1eeca6e062",
+      "title_zh": "Hacker News更新",
+      "digest_zh": "Hacker News 上关于一项旨在提供联邦监管前沿人工智能的法案的热帖，获得397个赞和311条评论。",
+      "representative_id": "1eeca6e062",
+      "member_ids": [
+        "dca6a1d851",
+        "41618b0d28",
+        "1eeca6e062",
+        "a0247ad4d9",
+        "c581b66a08",
+        "4819570b9f",
+        "97ddb9f278",
+        "ede7fc8631"
+      ],
+      "member_urls": [
+        "https://whyileftgoogle.ai/",
+        "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+        "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+        "https://github.com/apple-aiml-research/ml-simplefold",
+        "https://lamag.com/technology/hidden-oil-wells/",
+        "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "source_count": 1,
+      "score_max": 40,
+      "continued_from": null,
+      "first_seen": "2026-12-11",
+      "latest_published_at": "2026-12-10T22:57+08:00"
+    },
+    {
+      "id": "efd74f96215",
+      "title_zh": "量子位报道AI进展",
+      "digest_zh": "国产触觉灵巧操作模型全栈开源，性能超越GPT-6 Astra与Fable 5.2，触觉训练数据暴涨近10倍。",
+      "representative_id": "fd74f96215",
+      "member_ids": [
+        "d044094bf5",
+        "2a7992acd1",
+        "fd74f96215",
+        "bc2b2ab52e",
+        "50b013b72f",
+        "534425dbad"
+      ],
+      "member_urls": [
+        "https://www.qbitai.com/2026/12/516410.html",
+        "https://www.qbitai.com/2026/12/516330.html",
+        "https://www.qbitai.com/2026/12/516393.html",
+        "https://www.qbitai.com/2026/12/516326.html",
+        "https://www.qbitai.com/2026/12/516318.html",
+        "https://www.qbitai.com/2026/12/516244.html"
+      ],
+      "sources": [
+        "量子位"
+      ],
+      "source_count": 1,
+      "score_max": 65,
+      "continued_from": null,
+      "first_seen": "2026-12-11",
+      "latest_published_at": "2026-12-10T18:39+08:00"
+    },
+    {
+      "id": "e99eeb9edee",
+      "title_zh": "雷锋网报道AI应用与公司动态",
+      "digest_zh": "银河通用在2026生态大会上发布了全尺寸双足人形机器人，并介绍了其技术体系，包括世界动作模型WAM和AstraBrain URA等，预计2028年实现具身智能的突破。",
+      "representative_id": "99eeb9edee",
+      "member_ids": [
+        "a101f66c38",
+        "607ac42507",
+        "349e48dea6",
+        "99eeb9edee",
+        "f06355ad6e",
+        "3c3048ec9b",
+        "f4453ffa66"
+      ],
+      "member_urls": [
+        "https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html",
+        "https://www.leiphone.com/category/iot/ffWzXgbjIMGu49pZ.html",
+        "https://www.leiphone.com/category/industrynews/0UcINJSXFZgkC5gy.html",
+        "https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html",
+        "https://www.leiphone.com/category/industrynews/OE47qQLCHSNgInN2.html",
+        "https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html",
+        "https://www.leiphone.com/category/academic/k67KjZsDQZaziPCE.html"
+      ],
+      "sources": [
+        "雷锋网"
+      ],
+      "source_count": 1,
+      "score_max": 65,
+      "continued_from": null,
+      "first_seen": "2026-12-11",
+      "latest_published_at": "2026-12-10T21:51+08:00"
+    },
+    {
+      "id": "e7c8b3cf818",
+      "title_zh": "IT之家报道华为产品更新",
+      "digest_zh": "华为海外推出 Pura X Max 阔折叠手机全球版，搭载麒麟 9030 Pro 芯片，性能提升显著。",
+      "representative_id": "7c8b3cf818",
+      "member_ids": [
+        "7c8b3cf818",
+        "572c5ddd0e",
+        "d66d1c2dbb",
+        "7bb2ec2c47",
+        "cf47a3f959",
+        "d4e5895484"
+      ],
+      "member_urls": [
+        "https://www.ithome.com/1/040/197.htm",
+        "https://www.ithome.com/1/040/196.htm",
+        "https://www.ithome.com/1/040/195.htm",
+        "https://www.ithome.com/1/040/192.htm",
+        "https://www.ithome.com/1/040/193.htm",
+        "https://www.ithome.com/1/040/194.htm"
+      ],
+      "sources": [
+        "IT之家"
+      ],
+      "source_count": 1,
+      "score_max": 45,
+      "continued_from": null,
+      "first_seen": "2026-12-11",
+      "latest_published_at": "2026-12-10T23:56+08:00"
+    }
+  ]
+}

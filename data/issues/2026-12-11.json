@@ -1,0 +1,51 @@
+{
+  "issue": 79,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-10T17:21:57",
+  "stats": {
+    "collected": 81,
+    "duplicates": 0,
+    "analyzed": 69,
+    "blocked": 12,
+    "selected": 1,
+    "events": 2,
+    "sources": [
+      "DeepMind Blog",
+      "Google News AI",
+      "Hacker News",
+      "HuggingFace Blog",
+      "IT之家",
+      "OpenAI News",
+      "Simon Willison",
+      "TechCrunch AI",
+      "The Decoder",
+      "量子位",
+      "雷锋网"
+    ]
+  },
+  "lead": {
+    "title": "CIA首次与私营AI公司分享机密情报",
+    "paragraph": "今日AI动态中，CIA首次与私营AI公司分享机密情报成为焦点，标志着政府与私营部门在AI领域的合作迈出重要一步。同时，国产触觉灵巧操作模型全栈开源，银河通用发布全尺寸双足人形机器人，以及华为Pura X Max折叠手机搭载麒麟9030 Pro芯片等创新产品也值得关注。",
+    "highlights": [
+      "44aa1b86df",
+      "fd74f96215",
+      "99eeb9edee",
+      "7c8b3cf818"
+    ]
+  },
+  "headline_ids": [
+    "44aa1b86df",
+    "fd74f96215",
+    "99eeb9edee"
+  ],
+  "briefing_ids": [
+    "7c8b3cf818",
+    "117679e4d1",
+    "1eeca6e062",
+    "01057d6995",
+    "59e896b56e",
+    "550e879ddd",
+    "b8e631073d",
+    "349bca1a08"
+  ]
+}
