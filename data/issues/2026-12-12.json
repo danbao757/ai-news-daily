@@ -1,0 +1,33 @@
+{
+  "issue": 80,
+  "date": "2026-12-12",
+  "generated_at": "2026-12-11T17:24:15",
+  "stats": {
+    "collected": 70,
+    "duplicates": 1,
+    "analyzed": 58,
+    "blocked": 11,
+    "selected": 2,
+    "events": 1,
+    "sources": [
+      "DeepMind Blog",
+      "YT DeepMind",
+      "雷锋网"
+    ]
+  },
+  "lead": {
+    "title": "雷鸟创新发布第四代彩色光学系统",
+    "paragraph": "今日，雷鸟创新发布第四代彩色光学系统，标志着微型化与量产技术的重大突破。同时，DeepMind在缓解电网拥堵方面取得进展，而其机器人对杂乱餐桌的识别挑战也引发关注。",
+    "highlights": [
+      "fff88d278b",
+      "34019ad799",
+      "c57e7530f0"
+    ]
+  },
+  "headline_ids": [
+    "fff88d278b",
+    "34019ad799",
+    "c57e7530f0"
+  ],
+  "briefing_ids": []
+}
