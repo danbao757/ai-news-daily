@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-13T16:38:23",
+  "events": [
+    {
+      "id": "e3f095e3971",
+      "title_zh": "Datasette支持Bluesky登录",
+      "digest_zh": "发布新认证插件 datasette-auth-atproto 0.1，支持使用 Bluesky 账户或其他兼容 AT Protocol 标识符登录 Datasette 实例，无需设置。",
+      "representative_id": "3f095e3971",
+      "member_ids": [
+        "3f095e3971",
+        "ebe3f0e51b"
+      ],
+      "member_urls": [
+        "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+        "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
+      ],
+      "sources": [
+        "Simon Willison"
+      ],
+      "source_count": 1,
+      "score_max": 5,
+      "continued_from": null,
+      "first_seen": "2026-12-14",
+      "latest_published_at": "2026-12-13T07:54+08:00"
+    },
+    {
+      "id": "e5e15c1bc80",
+      "title_zh": "AI领域新闻和观点汇总",
+      "digest_zh": "OpenAI 发布了新的旗舰产品 GPT-6.3 Astra，用于编码、设计和专业工作，保持了 $8/$40 的 API 定价，增加了 24 小时持续推理模式，并在 Terminal-Bench 4.1 上达到了 67.3% 的成绩。",
+      "representative_id": "dbaec41e9d",
+      "member_ids": [
+        "50a2914aad",
+        "17d5598f52",
+        "82f116f057",
+        "d608eb4dd0",
+        "fb9c112c4b",
+        "93c57acb80",
+        "b2d30294be",
+        "4d64bf9561",
+        "1092c7a737",
+        "2f46df91b6",
+        "760013eda0",
+        "0cbb7db22e",
+        "bbcc7a3b27",
+        "dbaec41e9d",
+        "2af294cc67",
+        "602c61d6e7",
+        "2afd2c268c",
+        "d457e1cc8e",
+        "6829a6b967",
+        "c62b4857df",
+        "02c2a08902",
+        "eb3bbaf117",
+        "e321464927",
+        "2ad5f6db6e",
+        "1ef8b3daf4",
+        "838f173754",
+        "c916c64f99",
+        "672f85fba0"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+        "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+        "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+        "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+        "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+        "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+        "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+        "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+        "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+        "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+        "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+        "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTN3SFV5ZUpjcERQdjUxbUNvc1gtWDZZTDIzN1U3WlFsNmRYZEhmMG9hdDlDZXZKWmJLd1dJTDBPaXdqNmI2OU1NRmFMLVNKYlplOXFHeHVOU3cwYVlvRXpCaEI3ZkI0bDFJSWRybTZ4Z25jTWRXeEpOdXV2WUZRbUhhTl90eUVPVVVEQWFqZzZYRFY1cG9BTUFVU2lYYTJaaXRSTF9hSmZNaUE?oc=5",
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxME5jWUVFR2lKSURvSGZLNllmTnh6YmxTbUdpR3ZHeko2N0gtbWZYVzBWcHZwUlNkdkFBajRkeVJqODhLd09nTlBLUWZyQW5YblBjRmpab3NqWjVVS2tpWk1xaHV4cFZZUUtfTHIzcUlnSTE5c2NDeUZtX29keTDSAYQBQVVfeXFMUHkzd0FOemcwczRQRDljd2JQOTNXSW9iRVFCR09TMWw0TFdvb2hoTUg2cVhzWm5VblV1cmgyd3pQdndQOHNqeFlZb1dITEU3M1FvWExlQ185WTRsQ1pBcUZ1OGRkNFNFbVE2bXlMZFQ3ay1OMXVNVGx6elZZWVpkYllMNDFB?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU1l2M2w2YnpuRWtONUdROEN3MGpPdlVMZ0tVWUotX1BCdWFfbHJ5c29JV1ROc0JfQmpndnlaYmlEdGhOWlcybDFORmdkcFNpQ0FTaGNTQ2g3Yk12R3k5d3NLSDhqemVNLWlROG02SkdobGFDTUJxbHZHV2x0c2JqM3F4NFdEMEtkYjFXdDhZTm15MGpoM25ydEgxT3JtbmhpNEduR01HdE9NaEVN?oc=5",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxObk9wVC1uMEhCal9ESDcyYmtRUU9VWjJDbWhndEE0c2RMV0QxQS1iN0RKT0pmUnBMdUhtY1NObUJQVERxalprWWNCWDA4eldPZzJPcDlKMUlmU3hlU2ZwSzNzQjJwakJtNzBSRElPVHU4VVRrR1BwMGpQSl94a05td19KdFBkNlpSLTFLU3RzMA?oc=5",
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWS1rNmlhbmNxdkJfaU9FR1pxdEh4MGdOWUdlZDFCUUstcXJmVEhoREIzYzI0NHdOS05Jcl9MTkFRbFNxT2VKd2x6VzhuWDM3SzZDdUpaMDZiUy1tNHlEU2RLQnd2YnF5b1BweGdRWFV5UkFDeFQ2Qkt1c0sycFhhVzFEQQ?oc=5",
+        "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+        "https://claude.com/pricing",
+        "https://100toolkit.com/blog/uvb-76/",
+        "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+        "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+        "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+        "https://github.com/tuct/alpstuga-esphome",
+        "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+      ],
+      "sources": [
+        "Google News AI",
+        "Hacker News",
+        "MarkTechPost",
+        "TechCrunch AI",
+        "The Decoder"
+      ],
+      "source_count": 5,
+      "score_max": 75,
+      "continued_from": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "latest_published_at": "2026-12-13T23:50+08:00"
+    },
+    {
+      "id": "eaea2d053e4",
+      "title_zh": "追觅扫地机欧洲市场销量第一",
+      "digest_zh": "追觅科技扫地机在2026年前三季度欧洲市场出货量份额达34.1%，销售额份额达35.8%，位居第一。追觅扫地机通过技术创新和本地化运营，在欧洲市场取得成功，并在北美市场也展现出强劲的竞争力。",
+      "representative_id": "aea2d053e4",
+      "member_ids": [
+        "aea2d053e4",
+        "8298146a8b",
+        "0439ec624e",
+        "eda88fc8af"
+      ],
+      "member_urls": [
+        "https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html",
+        "https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html",
+        "https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html",
+        "https://www.leiphone.com/category/industrynews/UEnkLONcZJpQeLq7.html"
+      ],
+      "sources": [
+        "雷锋网"
+      ],
+      "source_count": 1,
+      "score_max": 35,
+      "continued_from": null,
+      "first_seen": "2026-12-14",
+      "latest_published_at": "2026-12-13T14:22+08:00"
+    },
+    {
+      "id": "ea85dfc2f96",
+      "title_zh": "乐元素游戏和苹果AI新品曝光",
+      "digest_zh": "彭博社记者马克·古尔曼透露，苹果2027年将推出一系列AI产品，包括首款智能眼镜、HomeView机器人版本、带摄像头传感器的AirPods等，预计将在六月的全球开发者大会上亮相。",
+      "representative_id": "a85dfc2f96",
+      "member_ids": [
+        "6534d9af18",
+        "a85dfc2f96",
+        "797c608ef4",
+        "5fe3e97229",
+        "d1e742a15a"
+      ],
+      "member_urls": [
+        "https://www.ithome.com/1/041/263.htm",
+        "https://www.ithome.com/1/041/262.htm",
+        "https://www.ithome.com/1/041/261.htm",
+        "https://www.ithome.com/1/041/259.htm",
+        "https://www.ithome.com/1/041/257.htm"
+      ],
+      "sources": [
+        "IT之家"
+      ],
+      "source_count": 1,
+      "score_max": 45,
+      "continued_from": null,
+      "first_seen": "2026-12-14",
+      "latest_published_at": "2026-12-14T00:00+08:00"
+    }
+  ]
+}

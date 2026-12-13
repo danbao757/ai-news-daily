@@ -1,0 +1,37 @@
+{
+  "issue": 82,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-13T16:38:23",
+  "stats": {
+    "collected": 46,
+    "duplicates": 1,
+    "analyzed": 39,
+    "blocked": 6,
+    "selected": 1,
+    "events": 1,
+    "sources": [
+      "IT之家",
+      "MarkTechPost",
+      "Simon Willison",
+      "雷锋网"
+    ]
+  },
+  "lead": {
+    "title": "OpenAI发布GPT-6.3 Astra",
+    "paragraph": "OpenAI最新发布的GPT-6.3 Astra模型在相同价格下，在Terminal-Bench 4.1测试中达到67.3%的效率，苹果2027年AI新品包括智能眼镜和HomeView机器人版本，追觅扫地机在欧洲市场表现强劲，同时datasette-auth-atproto 0.1发布。",
+    "highlights": [
+      "dbaec41e9d",
+      "a85dfc2f96",
+      "aea2d053e4",
+      "3f095e3971"
+    ]
+  },
+  "headline_ids": [
+    "dbaec41e9d",
+    "a85dfc2f96",
+    "aea2d053e4"
+  ],
+  "briefing_ids": [
+    "3f095e3971"
+  ]
+}
