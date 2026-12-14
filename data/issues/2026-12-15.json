@@ -1,0 +1,27 @@
+{
+  "issue": 83,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-14T16:29:39",
+  "stats": {
+    "collected": 55,
+    "duplicates": 0,
+    "analyzed": 48,
+    "blocked": 7,
+    "selected": 1,
+    "events": 1,
+    "sources": [
+      "Simon Willison"
+    ]
+  },
+  "lead": {
+    "title": "GPT-6.3 Astra在视频创作和3D建模领域表现卓越",
+    "paragraph": "OpenAI最新发布的GPT-6.3模型Astra在视频创作和3D建模领域展现出显著优势，标志着AI在创意内容生成领域的又一重大突破。",
+    "highlights": [
+      "ae819e39d3"
+    ]
+  },
+  "headline_ids": [
+    "ae819e39d3"
+  ],
+  "briefing_ids": []
+}
