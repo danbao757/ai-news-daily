@@ -1,0 +1,52 @@
+{
+  "issue": 84,
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T19:36:13",
+  "stats": {
+    "collected": 83,
+    "duplicates": 1,
+    "analyzed": 76,
+    "blocked": 6,
+    "selected": 0,
+    "events": 1,
+    "sources": [
+      "DeepMind Blog",
+      "GitHub Blog",
+      "MIT Tech Review",
+      "OpenAI News",
+      "Simon Willison",
+      "TechCrunch AI",
+      "The Decoder",
+      "YT Matt Wolfe",
+      "雷锋网"
+    ]
+  },
+  "lead": {
+    "title": "AI视频剪辑技术突破，Kling AI发布Kling 4.5预览版",
+    "paragraph": "今日AI动态中，Kling AI发布Kling 4.5预览版，可一次生成45秒AI视频剪辑，标志着AI视频编辑技术的重大进步。同时，Deepseek最新模型在黑客性能和价格上击败对手，谷歌向免费Gemini Mac用户开放后台电脑使用功能，英国CMA命令WhatsApp在调查期间允许其他AI代理，AI初创公司面临产品市场匹配挑战。",
+    "highlights": [
+      "696f3dec66",
+      "9b0139c980",
+      "0e42f2c145",
+      "3d0dfa0d47",
+      "e489702617"
+    ]
+  },
+  "headline_ids": [
+    "8e669ca740",
+    "696f3dec66",
+    "597567394a"
+  ],
+  "briefing_ids": [
+    "9b0139c980",
+    "0e42f2c145",
+    "3234257a61",
+    "4be2f6ec42",
+    "1f05009978",
+    "028845f087",
+    "3d0dfa0d47",
+    "e489702617",
+    "c89a305ded",
+    "c082269cff"
+  ]
+}
