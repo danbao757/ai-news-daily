@@ -1,0 +1,37 @@
+{
+  "issue": 85,
+  "date": "2026-12-17",
+  "generated_at": "2026-12-16T18:01:36",
+  "stats": {
+    "collected": 88,
+    "duplicates": 10,
+    "analyzed": 70,
+    "blocked": 8,
+    "selected": 4,
+    "events": 3,
+    "sources": [
+      "Simon Willison",
+      "The Decoder",
+      "YT DeepMind",
+      "量子位"
+    ]
+  },
+  "lead": {
+    "title": "OpenAI 自研芯片提升 GPT 推理性能",
+    "paragraph": "OpenAI 最新自研芯片在 GPT 模型推理性能上超越英伟达，同时Blacklight Science 利用 AI 将随机数生成器数据转化为实际测量论文，DeepMind 发布关于被动 3D 量子存储的研究，datasette-secrets 0.3a1版本发布。",
+    "highlights": [
+      "5f77e90727",
+      "da0055c7cc",
+      "2f325878ad",
+      "439485f14a"
+    ]
+  },
+  "headline_ids": [
+    "5f77e90727",
+    "da0055c7cc",
+    "2f325878ad"
+  ],
+  "briefing_ids": [
+    "439485f14a"
+  ]
+}
