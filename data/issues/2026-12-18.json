@@ -1,0 +1,29 @@
+{
+  "issue": 86,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-17T18:21:01",
+  "stats": {
+    "collected": 70,
+    "duplicates": 1,
+    "analyzed": 61,
+    "blocked": 8,
+    "selected": 3,
+    "events": 1,
+    "sources": [
+      "DeepMind Blog",
+      "雷锋网"
+    ]
+  },
+  "lead": {
+    "title": "Anthropic Agent Harness 实验展示智能体自主协作能力",
+    "paragraph": "Anthropic 公司的研究揭示了其智能体 Agent Harness 的自主协作能力，同时DeepMind 在其博客上发布了 Gemini Live 1 和 Gemini Live Duplex 1 模型，进一步推进了自然对话技术的发展。",
+    "highlights": [
+      "1b0d3f6ab7"
+    ]
+  },
+  "headline_ids": [
+    "0a1fec14b7",
+    "1b0d3f6ab7"
+  ],
+  "briefing_ids": []
+}
