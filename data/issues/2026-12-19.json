@@ -1,0 +1,39 @@
+{
+  "issue": 87,
+  "date": "2026-12-19",
+  "generated_at": "2026-12-18T18:05:42",
+  "stats": {
+    "collected": 80,
+    "duplicates": 2,
+    "analyzed": 64,
+    "blocked": 14,
+    "selected": 4,
+    "events": 2,
+    "sources": [
+      "GitHub Blog",
+      "HuggingFace Blog",
+      "IT之家",
+      "Simon Willison",
+      "The Decoder"
+    ]
+  },
+  "lead": {
+    "title": "OpenAI 发布 GPT-Live-1.2，ChatGPT 多模态交互升级",
+    "paragraph": "OpenAI 最新发布 GPT-Live-1.2，ChatGPT 现可同时看、听、说，带来多模态交互体验。同时，谷歌发布 Gemini Helium 模型，编程速度提升至 Hydrogen 的两倍。GitHub Copilot Fusion 也更新了模型选择机制，并解答了 GitHub Copilot Day 的问题。",
+    "highlights": [
+      "f77cb564e2",
+      "99ff0e09c1",
+      "60eecbf2d5",
+      "e86c773126"
+    ]
+  },
+  "headline_ids": [
+    "f77cb564e2",
+    "99ff0e09c1",
+    "d9b1f9b087"
+  ],
+  "briefing_ids": [
+    "60eecbf2d5",
+    "e86c773126"
+  ]
+}
