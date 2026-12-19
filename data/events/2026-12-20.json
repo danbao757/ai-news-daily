@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-19T17:35:06",
+  "events": [
+    {
+      "id": "e7654c1a5d0",
+      "title_zh": "Simon Willison发布多个项目",
+      "digest_zh": "发布了 ijson-pyodide 3.6.0.post1 版本，作为临时解决方案，因为 ijson Python 流式 JSON 解析库尚未在 PyPI 上提供 WebAssembly/Pyodide 轮子。",
+      "representative_id": "7654c1a5d0",
+      "member_ids": [
+        "24330fc6bb",
+        "7331f45a06",
+        "5ed14987e2",
+        "7654c1a5d0"
+      ],
+      "member_urls": [
+        "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+        "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+        "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+        "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+      ],
+      "sources": [
+        "Simon Willison"
+      ],
+      "source_count": 1,
+      "score_max": 5,
+      "continued_from": null,
+      "first_seen": "2026-12-20",
+      "latest_published_at": "2026-12-19T05:31+08:00"
+    },
+    {
+      "id": "e8485ed6425",
+      "title_zh": "AI领域新闻和观点汇总",
+      "digest_zh": "文章揭示了OpenAI、Anthropic和Google在人工智能安全领域面临的人才流失问题，对行业趋势有重要影响。",
+      "representative_id": "ca95d28e98",
+      "member_ids": [
+        "b7ec5f09b0",
+        "a08493666a",
+        "d4909f13ef",
+        "952f743ac1",
+        "5d131f4af2",
+        "6b252eff97",
+        "b399f23d2d",
+        "02816b136f",
+        "2cdcfbd5f1",
+        "0c9d9d2aa4",
+        "d62a01499d",
+        "9af0d333f2",
+        "42c86b39ca",
+        "0d6eb95b6b",
+        "b80beb5f20",
+        "c22fb85690",
+        "4f09eb02f2",
+        "993c613e6c",
+        "da17494f0d",
+        "ca95d28e98",
+        "94bcefa3a0",
+        "394392c664"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+        "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+        "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+        "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+        "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+        "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+        "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+        "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+        "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+        "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+        "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+        "https://www.youtube.com/shorts/_ZH7srJVw20",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTUh5dV9vMlFDNExub0lORlRnelYzY3NuNVktYm94Tk1aN1ZiMnN5cS1CZmFTWWZHVzdPeHU3UFRoalFpNkJpVTBoUGlyY2pBV3dITFN3VWRmMjNBdjZIWGZyS2ItREo4LS02MTcwM2tXNkk4b3dmZjVENEdfSFBVNzNQYTJaTko0V01Tbm54czVqSS0tVTVNblpYVGlDazYxRHJjeUJCQW1vSUpTbGc?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVk1HVXV6N1MxQ01JZHhlMVJ6aTh0M3VMM0NGRGx6MnFDQ3lNOG1VU2RNdkxrcUc1dmFMdGpIZloxZVA4eEI2aFBGXzJXck9GMHRJc2NhVVlfSXlieEVCMHV0WmJqRUpNN2pUaTlPSWM5c3ZFSTVEdW5CRDdwVnR0WjZMS1VKT0NmTFJGRjBhSFhJN1ktT091X2NTZUtQYUx1?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcm9sR0RoZTctQmZObHNfWl9OQmd6b0VwMWYtc3ZwWGtjbVJjLUdxVmd2c1dxWjZ5RFY3WVFzc0xMbkgtemprV2s2bzZ1Tm9Gd3hDaHR0Qmo4MEhBeGhBOW94QkU0NmJrZHk1ZG01SkR2aHRDbjVUYWszVWI1THc3SjdIR3ZMd0FsX0xMNWpTMkpYRGZPQk5DZg?oc=5",
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KSHpVTUdmSTBBNV9ELS1oZ3c0LTFSMVZKWS1vS0NZdVlUVkdwbFFSU0NpQlNraUVrbEYyN2FmVTBPYjNHZ3p6MndudDRCdE1idWM2Q3huMjZBaXZ4dUdFWHYwQ29tOE1xenpEWDNFWllsdHJYbVE3NkVtVdIBgAFBVV95cUxPMmxmd2NyaE5LT2RwWGNKb0I4NHBaVjhYd29xU25EVXNzanVKNmZ1ekpYNUdfclREQU5Dd0ZGdnBsN3hCdkl5OTJfbTRMZzh4NVdudklYQThBMkZQdUxBbHZNQzdZSVpsM2RNR3cycy1VaEtmdk1oTHJoS2FoSGpOZw?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNblI0WnAyZlVtNnN4YnRyVkVaNW1tNVBjaC1ad2xUSFNRR3JfTU9LSVE3ZW9VLVFNZDEwRXFNTDFZb1RUcFZVTE5jTGVFTEZnWlZnYmR1Zkd3Q0JnTEEwNlNUc3ZhandNVllBeVZWbmp1YlMwZ3lBSHhJM213eWFobzM3SjEwS3R2YVZRQVZHTXR3SXNaVy1ZS0hza3BmTGtLbGhmTXM4aE9TQ3JE?oc=5",
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxON0FMNnZoWjZtbHVKdDVWWGZNYU5Edl9BTlNUT1BScGhIblJYMkw3UVdSLWxZQTNLOU95ZEFrYWhHNDZXRWw5VDBjWFh6aHBOVC1fT1pBbWV6c3RuZHFEQklmWjVmUUN4WkdqTEY3M1Nqd09hcndxSzFXS0o0RlNxZTBzSEhaUDBQWHdiYndOTEhBOXVSTWE1WE1NZnNIOENCMTREQmt6bHpqVTlNTFB3?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz?oc=5"
+      ],
+      "sources": [
+        "Google News AI",
+        "MarkTechPost",
+        "TechCrunch AI",
+        "The Decoder",
+        "YT Matt Wolfe"
+      ],
+      "source_count": 5,
+      "score_max": 70,
+      "continued_from": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "latest_published_at": "2026-12-20T01:07+08:00"
+    },
+    {
+      "id": "e4980d15ecb",
+      "title_zh": "Hacker News AI相关新闻",
+      "digest_zh": "Hacker News 上的一篇热帖显示，前员工表示 OpenAI 和 Anthropic 在发展过程中更注重胜利而非安全。",
+      "representative_id": "4980d15ecb",
+      "member_ids": [
+        "d608a5b048",
+        "c8674f293d",
+        "4980d15ecb",
+        "a1a197df4e",
+        "a123c3cfef",
+        "1e81f7a864",
+        "0767f447e2"
+      ],
+      "member_urls": [
+        "https://github.com/the-shop/mitnc",
+        "https://twitter.com/mark_k/status/2134189805395120497",
+        "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+        "https://twitter.com/Jwestrob/status/2133940936669581496",
+        "https://opendingo.com/research/2026-11-popular-websites",
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "https://dev.meta.ai/models/muse-video"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "source_count": 1,
+      "score_max": 40,
+      "continued_from": null,
+      "first_seen": "2026-12-20",
+      "latest_published_at": "2026-12-20T00:14+08:00"
+    },
+    {
+      "id": "e64c74f6d1c",
+      "title_zh": "地平线技术进展",
+      "digest_zh": "地平线与奇瑞汽车合作，全新风云T9L全球首搭地平线星空Starry™6P舱驾融合芯片与咖咖虾KKClaw™整车智能体操作系统，标志着整车智能体时代的开启。",
+      "representative_id": "64c74f6d1c",
+      "member_ids": [
+        "6ed22424ad",
+        "77525df5ec",
+        "64c74f6d1c",
+        "97ff6de625"
+      ],
+      "member_urls": [
+        "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html",
+        "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
+        "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html",
+        "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html"
+      ],
+      "sources": [
+        "雷锋网"
+      ],
+      "source_count": 1,
+      "score_max": 70,
+      "continued_from": null,
+      "first_seen": "2026-12-20",
+      "latest_published_at": "2026-12-19T21:33+08:00"
+    },
+    {
+      "id": "ecca2f26da5",
+      "title_zh": "IT之家科技新闻",
+      "digest_zh": "OpenAI的GPT-6.3 Astra模型通过分析汽车异响成功诊断故障，展示了其在非传统领域的应用潜力。",
+      "representative_id": "cca2f26da5",
+      "member_ids": [
+        "cca2f26da5",
+        "b58570fc9c",
+        "7ec75cc0da",
+        "e06d924f71",
+        "4a4dd68d7c"
+      ],
+      "member_urls": [
+        "https://www.ithome.com/1/044/632.htm",
+        "https://www.ithome.com/1/044/630.htm",
+        "https://www.ithome.com/1/044/629.htm",
+        "https://www.ithome.com/1/044/627.htm",
+        "https://www.ithome.com/1/044/618.htm"
+      ],
+      "sources": [
+        "IT之家"
+      ],
+      "source_count": 1,
+      "score_max": 70,
+      "continued_from": null,
+      "first_seen": "2026-12-20",
+      "latest_published_at": "2026-12-19T23:40+08:00"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "issue": 88,
+  "date": "2026-12-20",
+  "generated_at": "2026-12-19T17:35:06",
+  "stats": {
+    "collected": 48,
+    "duplicates": 0,
+    "analyzed": 43,
+    "blocked": 5,
+    "selected": 5,
+    "events": 1,
+    "sources": [
+      "Hacker News",
+      "IT之家",
+      "Simon Willison",
+      "The Decoder",
+      "雷锋网"
+    ]
+  },
+  "lead": {
+    "title": "谷歌DeepMind安全研究员离职，AI控制引担忧",
+    "paragraph": "谷歌DeepMind安全研究员离职并发出警告，指出我们可能面临失去对AI控制的危险。同时，地平线星空与咖咖虾量产落地，搭载风云T9L处理器，OpenAI GPT-6.3 Astra 添加汽修诊断功能，引发行业关注。",
+    "highlights": [
+      "b399f23d2d",
+      "64c74f6d1c",
+      "cca2f26da5"
+    ]
+  },
+  "headline_ids": [
+    "b399f23d2d",
+    "64c74f6d1c",
+    "cca2f26da5"
+  ],
+  "briefing_ids": [
+    "4980d15ecb",
+    "550f5b152a",
+    "7654c1a5d0"
+  ]
+}
