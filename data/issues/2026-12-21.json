@@ -1,0 +1,37 @@
+{
+  "issue": 89,
+  "date": "2026-12-21",
+  "generated_at": "2026-12-20T17:43:10",
+  "stats": {
+    "collected": 50,
+    "duplicates": 0,
+    "analyzed": 43,
+    "blocked": 7,
+    "selected": 4,
+    "events": 1,
+    "sources": [
+      "IT之家",
+      "Simon Willison",
+      "The Decoder",
+      "雷锋网"
+    ]
+  },
+  "lead": {
+    "title": "OpenAI 展示 AI 自我优化潜力",
+    "paragraph": "OpenAI 展示了 AI 模型的自我优化潜力，引发业界关注；同时，π₁ 机器人基础模型发布，登顶具身「纯大脑」领域。北京人形中试验证平台实现机器人造机器人，技术进步显著。",
+    "highlights": [
+      "ae49519a1f",
+      "41e4e3b9d6",
+      "3c4e806ce8"
+    ]
+  },
+  "headline_ids": [
+    "ae49519a1f",
+    "41e4e3b9d6",
+    "3c4e806ce8"
+  ],
+  "briefing_ids": [
+    "bbc5bb7a87",
+    "0aef20c228"
+  ]
+}
