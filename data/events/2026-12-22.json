@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-21T16:52:41",
+  "events": [
+    {
+      "id": "e6c6bf9729b",
+      "title_zh": "OpenAI相关新闻",
+      "digest_zh": "OpenAI 发布了 OpenAI Voyager 项目，旨在为公司和研究人员提供访问下一代人工智能能力的途径，以解决长期存在的问题并实现以前不可能的结果。",
+      "representative_id": "6c6bf9729b",
+      "member_ids": [
+        "6c6bf9729b",
+        "f63c4d8b71",
+        "9ba978cd7e",
+        "9d5c7c324c",
+        "e83611b2fe",
+        "4bf10011fe",
+        "e337acc79c",
+        "b8cf0e397a",
+        "111dd4a872",
+        "f8294e641d"
+      ],
+      "member_urls": [
+        "https://openai.com/index/voyager",
+        "https://openai.com/index/next-generation-game-development",
+        "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+        "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+        "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWTZEbk4xLUc5aE9qc29GSUpvUVJwbXY5Wkl5S3h2dXJ3eDRJTXB3QkpnamhNVFJCVDI1c3NZSmlfLXBEVUUtVUxPWlgwN2tZaUhNSHdvM3A5ZXhhMndVZDRnRVN5dEdkWFBFZnpZVmFWdzBLZ0dVTS1ZNUJvVW52RFoxRXNULThxUTUwbGZEb2o?oc=5",
+        "https://openai.com/index/voyager/",
+        "https://openai.com/index/gpt-ada-physics/",
+        "https://www.leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html",
+        "https://www.leiphone.com/category/ai/c3giwNIT7JwV1sCL.html"
+      ],
+      "sources": [
+        "Google News AI",
+        "Hacker News",
+        "OpenAI News",
+        "TechCrunch AI",
+        "雷锋网"
+      ],
+      "source_count": 5,
+      "score_max": 70,
+      "continued_from": null,
+      "first_seen": "2026-12-22",
+      "latest_published_at": "2026-12-22T00:42+08:00"
+    },
+    {
+      "id": "e161319e6b5",
+      "title_zh": "AI领域其他新闻",
+      "digest_zh": "OpenAI 的 GPT-Ada 模型在两篇预印本中被描述为帮助物理学家模拟加速宇宙并接近实时模拟标准模型。",
+      "representative_id": "161319e6b5",
+      "member_ids": [
+        "161319e6b5",
+        "79ba747c37",
+        "68798eb8ee",
+        "8ac14bf754",
+        "31d5d4ae0d",
+        "ea39f80573",
+        "0ae72ae8a9",
+        "d4ba9351ec",
+        "56d175c499",
+        "794f5b389f",
+        "e4a512b866",
+        "e98f6c7b5f",
+        "b5069e8a3e",
+        "7f712a0f55",
+        "1507b1729b"
+      ],
+      "member_urls": [
+        "https://openai.com/index/gpt-ada-physics",
+        "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxORkFHTVdXRE9aY2N5Ui1tVkNQVG45akhEMXg5bVpFSGI2WFVlRENQM1lDTGlERkdpUldFMERabndJLTYwZFlETjhmUnJPNkZEV3AzbHM2N2NQanBaWlJBWXlTLWZXTkNvMm5WRV95NlRQUWdnY3FHMU5mMWEyQ29ZMm1FWFdkVWFDd01WdFRDR091T3NiWUZVVEpkQ2h2bHc?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcngzSG1BOVhtS05Xb0VCbXVoYUdPam1pU3RORU84VnI2LUtxYUZjM3FRMFJtelU5ZnliRzgwUU1icUFRNHpkb3RJQ2ZkZFhOTGpHWk5aZjZNYkNUY0FNYzhPaW5kN0YxakUzWTgybE5xak9KQkc4X21YeVBiSEF2VXRnU21sLXR0MktMSg?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEMFVra3k5cVlQb01jNlRGcTA4LVhJZUlxVkUzM0p0Z2IxR0tiY0czbi1NX09ycFVsTkV2Z09SMVZoMTBHUFVJbWI3bXlJZ0dCRHZXbW94U0lxbGxJaUwtOUM0M1ZHLTJxR2tMOEpjNnRpMEVVQnltcGlDZjFidw?oc=5",
+        "https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a",
+        "https://simmsreeve.com/blog/lucky/",
+        "https://legal.epicgames.com/epicgames/tos/preview",
+        "https://twitter.com/macintogdev/status/2134722652149358923",
+        "https://www.leiphone.com/category/ai/4fBejWZ3l4kpvyZh.html",
+        "https://www.leiphone.com/category/transportation/JnnhUDWHe0C1Hqyd.html",
+        "https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html",
+        "https://www.leiphone.com/category/industrynews/LdBQSBtCyKapXoNk.html",
+        "https://www.ithome.com/1/045/412.htm",
+        "https://www.ithome.com/1/045/410.htm"
+      ],
+      "sources": [
+        "Gary Marcus",
+        "Google News AI",
+        "Hacker News",
+        "IT之家",
+        "MarkTechPost",
+        "OpenAI News",
+        "雷锋网"
+      ],
+      "source_count": 7,
+      "score_max": 70,
+      "continued_from": null,
+      "first_seen": "2026-12-22",
+      "latest_published_at": "2026-12-21T23:27+08:00"
+    },
+    {
+      "id": "eea65f29e8f",
+      "title_zh": "AI相关技术文章和观点",
+      "digest_zh": "五位GitHub员工分享了他们的工作方式、自动化内容以及如何构建自己的技能。",
+      "representative_id": "ea65f29e8f",
+      "member_ids": [
+        "ea65f29e8f",
+        "c8f82caec7",
+        "2fdaa79060",
+        "089674a874",
+        "cba5fa639d",
+        "10ef45704f",
+        "bc6b6018da",
+        "e0ce8093ba",
+        "bd1888c24d",
+        "f109da8c4a",
+        "61da5091a3",
+        "03b32e4187"
+      ],
+      "member_urls": [
+        "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+        "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+        "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+        "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxObWVPcnJkc3lFUTlha2F1MEZLXzRqNzRWZE1TLW96S2taWmlMUFNnNEE3eFpuNWJDRHBzYzZwLXBYZm9sRko1QkZQN29zUFdsQkRsVGJuRlhoLTRqSWdFaWpNaTFycmcyV0FtOWpPRHNyTmpwV19VV2tUczA2RVc4dXk1N2h0VHIxZWF0Um4yMUc?oc=5",
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CTnYzd25BYkpGcml4MHZmMDhUZWhEREI0c1dXdzUwalJjU3RlQnIxb0hybUQwbUFZM3NFWFBUUElDLU9kdzRBbVRuQW1HdmRuVFNjbWVhUXNONV9JQms1aWxrQXYyS25SR0ZFZHhTdC01UF9QWDc4dQ?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUHM0TmE5V25YYVktbmJxU2lhLWFBdHdRaFh6S0taRTBJLVdlWmdSY2Y0R2JINkU5Wk11d3RSRmZEd0ZfbUtJTWstc29TUnFUYlVjV2lUT20yQm9ya2NjaVJ5cVVtdXVhYjlBMXNneWo1aUQzcDgzVTRzSklJQ1RJaThhLXdRODdXSXdlS1RLS1M5VGN5RFRuTUxB0gGfAUFVX3lxTE4wUTk1Ty1JQzlKd28zeFRHUW9tQ0Rvc2UydDNoa1MwdDB6SnZpRlRUVW5XNUhLOXpCckN1TmJEX21kNnZfQkMweERERnRjMXp3QWozeldpWUptUmJMVnVlZ3ZwS3BrdXp6RDI0aWV5UFVkTkFpUXVCZm5oR1N6VVA2RUloUm5XYml6TTVSWFZZczhFbUJvYWF2aVEwWElsaw?oc=5",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQnBEbnR6SDNCcU1UUXRIaG5FN29Kak5XSTNTY1YxSGVEckJDV053RlNvRUF3Nm94X002XzNpRXJVUWhiejBBRXhybENCbFJDSl9OT1NpVnBtWUVPWmdZaWJWQzkyLW1ORGZQYVlXQlFtZHVmMy1yYjZOdi1EVlNWV1cwRmRxR1BFMDJURERqMnJTbGEybzJTRUZ0Q092R0NRNkwwNmhPdkxKQmswd0FKb1B0UTdNTEozUU1GVA?oc=5",
+        "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+        "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+        "https://twitter.com/arthurmensch/status/2134902728568774739",
+        "https://www.leiphone.com/category/industrynews/wK2I8QCumHcMhKbs.html"
+      ],
+      "sources": [
+        "GitHub Blog",
+        "Google News AI",
+        "Hacker News",
+        "MIT Tech Review",
+        "Simon Willison",
+        "雷锋网"
+      ],
+      "source_count": 6,
+      "score_max": 45,
+      "continued_from": null,
+      "first_seen": "2026-12-22",
+      "latest_published_at": "2026-12-22T00:00+08:00"
+    }
+  ]
+}
