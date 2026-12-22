@@ -1,0 +1,32 @@
+{
+  "issue": 91,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-22T19:55:13",
+  "stats": {
+    "collected": 71,
+    "duplicates": 0,
+    "analyzed": 59,
+    "blocked": 12,
+    "selected": 4,
+    "events": 3,
+    "sources": [
+      "Simon Willison",
+      "The Decoder"
+    ]
+  },
+  "lead": {
+    "title": "OpenAI发布GPT-6.2Cyber模型",
+    "paragraph": "OpenAI今日发布GPT-6.2 Cyber模型，该模型能够自动破解路由器固件，无需人工干预。同时，Anthropic推出Claude Sonnet 5.6和Claude Opus 5.6模型，亚马逊AI助手Instinct获得产品目录访问权限。",
+    "highlights": [
+      "8e2d20d4f9",
+      "8afd950883",
+      "f89d9728a9"
+    ]
+  },
+  "headline_ids": [
+    "8e2d20d4f9",
+    "8afd950883",
+    "f89d9728a9"
+  ],
+  "briefing_ids": []
+}
