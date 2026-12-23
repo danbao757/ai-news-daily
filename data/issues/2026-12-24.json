@@ -1,0 +1,42 @@
+{
+  "issue": 92,
+  "date": "2026-12-24",
+  "generated_at": "2026-12-23T19:36:35",
+  "stats": {
+    "collected": 64,
+    "duplicates": 1,
+    "analyzed": 54,
+    "blocked": 9,
+    "selected": 3,
+    "events": 2,
+    "sources": [
+      "Ars Technica",
+      "Hacker News",
+      "OpenAI News",
+      "Simon Willison",
+      "TechCrunch AI",
+      "The Decoder"
+    ]
+  },
+  "lead": {
+    "title": "产品发布智能体功能，代码贡献占比达100%",
+    "paragraph": "今日AI动态中，Simon Willison报道某产品发布智能体功能，其代码贡献占比高达100%，显示AI在技术领域的深入应用。同时，上海推出小微企业AI代币补贴政策，美国人工智能监管政策进展缓慢，艺术家利用AI创作动画等新闻亦值得关注。",
+    "highlights": [
+      "1fee6f2211",
+      "36a7dc4a7a",
+      "eb57984e46",
+      "47c8b33940"
+    ]
+  },
+  "headline_ids": [
+    "1fee6f2211",
+    "36a7dc4a7a",
+    "caf11fb467"
+  ],
+  "briefing_ids": [
+    "560831b940",
+    "eb57984e46",
+    "47c8b33940",
+    "d9564597a0"
+  ]
+}
