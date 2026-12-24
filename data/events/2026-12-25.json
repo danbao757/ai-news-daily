@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-24T19:30:30",
+  "events": [
+    {
+      "id": "e887eb3050a",
+      "title_zh": "AI领域新闻和观点",
+      "digest_zh": "Anthropic公司的AI代理正在处理大部分工作，其复杂性和自主性揭示了未来工作可能出现的奇特变化，对行业趋势有洞察价值。",
+      "representative_id": "887eb3050a",
+      "member_ids": [
+        "c235977513",
+        "f64d86b78b",
+        "887eb3050a",
+        "887eb3050a",
+        "e287f8f976",
+        "91e03c4b1a",
+        "1fbe0e65ce",
+        "b7a683f6df",
+        "310df55a32",
+        "f42074fc30"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+        "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+        "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+        "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+        "https://www.qbitai.com/2026/12/519147.html",
+        "https://www.qbitai.com/2026/12/519232.html",
+        "https://www.qbitai.com/2026/12/519165.html",
+        "https://www.qbitai.com/2026/12/519214.html",
+        "https://www.ithome.com/1/047/235.htm",
+        "https://www.ithome.com/1/047/234.htm"
+      ],
+      "sources": [
+        "Hacker News",
+        "IT之家",
+        "The Decoder",
+        "量子位"
+      ],
+      "source_count": 4,
+      "score_max": 62,
+      "continued_from": null,
+      "first_seen": "2026-12-25",
+      "latest_published_at": "2026-12-24T23:35+08:00"
+    },
+    {
+      "id": "efae17e8df8",
+      "title_zh": "AI相关技术文章和观点",
+      "digest_zh": "OpenAI CEO Altman 认为AI已达到转折点，并强调需要更强大的联邦监管。",
+      "representative_id": "fae17e8df8",
+      "member_ids": [
+        "3b815b0082",
+        "7c6f047990",
+        "221d5fba85",
+        "afb5de3acf",
+        "28332c2619",
+        "fae17e8df8",
+        "ec0fcf09a0",
+        "1c2bdb60f9",
+        "d2d3b7129b",
+        "136f15c289",
+        "ac82966bed",
+        "7857054aa2",
+        "6c91f7592e",
+        "d259095bd8"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+        "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+        "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+        "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ21jdE1xaEVaUklmR3V0c29QZDRtVEZWZGFBWGJQdFBOX1M3QVFabU1laUhrRXMyOEptV3BsbEtKLU9GMkxxN3NDZDB4emRoZEdSbXRJQS01alBhOTVPTGIyeGYwbnhMSm8xYUVZU1cxeUlIWWVqcm4yVjVfUWdtZUdZQVZ6X3gwbmhvczBqZDZON1dKaTlWWlhpeDBDcllQZVhjONIBqgFBVV95cUxQbXE2Y245bDJsazY5Q1dhQTBFUnR2bEZGSkVzSHNac0NJZld0ZVU4UWlYZjRlOV95eXNZTkNRdFBFVC1CN3NRLWJ6ckR6VWd2bXVJRWFydGZwbEZtNXdDeTNKYjF4M1JzNmdUMERPQ0xrT1U0V1lsZExXLVRiYWFNc3VBbk1UUEEwVThPWjBLOTFoZnBWbjN0VW9zNGZRNENsNHVfTkYyYkVjdw?oc=5",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZUc0enJaWU13bTFEQnlYblU4Y1pSRHFVTmJOZVliaDZtWDc3RXdQQVRaSUZZUE02VTluUXJBbl80VmVFNDRjMzQzYjVpU3lHTlk4N1NjeXJReWJHRnJQMDNEcmtBTWlraGRZcWVHLWZUY1ROb1RGcTFSNVdpbzZlM0RqRllhaTY3dU5aS3R2dVc4UDVodi1xbndSRXJQZmp3YWk2RzVMeE12cEtTckpsaTZ2QTYyMklW?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMTFZbjhLNTI3Y0xSeDdSSmpQR2pfMkVwT1NQd0NkY2l5enE1OTV3S2paMnhfS2tDZjRSZnMxaVV4bDV3c1RndWN4dDlQSEROMFVhamtOc25scTVMTzB5TGo5dVotcHgwTVNmRDJyNGVBMFd5QWljWXR0NlExTXM5c01iY2ZBRnZXYzNBNXBsX211SXlYU25kTw?oc=5",
+        "https://news.ycombinator.com/item?id=51039208",
+        "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+        "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "https://devin.ai/blog/neon-vs-opus",
+        "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+      ],
+      "sources": [
+        "Google News AI",
+        "Hacker News",
+        "MIT Tech Review",
+        "TechCrunch AI",
+        "The Decoder"
+      ],
+      "source_count": 5,
+      "score_max": 65,
+      "continued_from": null,
+      "first_seen": "2026-12-25",
+      "latest_published_at": "2026-12-25T02:34+08:00"
+    },
+    {
+      "id": "e7250fe0ac9",
+      "title_zh": "OpenAI和Anthropic新闻",
+      "digest_zh": "中国研究团队在AI新药结构预测领域取得突破，首选成功率达82%，具有行业影响力。",
+      "representative_id": "7250fe0ac9",
+      "member_ids": [
+        "61a9eafa0d",
+        "2d5eb7c50d",
+        "aa30d4af62",
+        "12990fb523",
+        "c424f3249b",
+        "6d870383e2",
+        "08c2aff643",
+        "60c181df9d",
+        "d7b04f0e5a",
+        "7250fe0ac9",
+        "d23df77e63",
+        "ba390a4dcd",
+        "44e2151998",
+        "dea9a344c5"
+      ],
+      "member_urls": [
+        "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+        "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+        "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+        "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMVlUQWYwbU4yWEZyY2FIVWZNLW0ycm5Wa1lqMGJGLVF1VVNudzJuMTIyYk5hTFJkRlhJRnNHcVg2cFJBV3hUR0pkbFBMdldjQlpFYUpNSHJDbk9HZHM0SWJxaTJ5MDlzelBIc1ZPc2NsNmViVHhwbElLM2JNcEpFNVI2Z292TmRpSl85enVSUDU5UTFfSW5RSTFtTjJtUndMek5XdGJRaTBkREk1cEkwZzlUbHM?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdi0yZnltWU5xcjU5eHZVWTlXQVJfNFk0b1pMZHNwOGZNN3F5OWJMRWdZb3RrWVlOeldHRW9jVmpBR0pvRGZyQVhRZF9IZmlyMlNaeXZWMkpCVmNsVXdQdG85eVc1TmtZUF9jTGVfTDlfS25VU25xQW9RSFVCb0lXd00yLWJlOGFuZjJOSm93?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOFVGTXlydXZoNXcxSTFNNU9ibXkwZ1dmTVlCaTN4R3g4U0FIUV9Nc0F1Q0dDQWMtQVNCd2wxdElTM2hVZ2JLRUVqQlBtUTYwNDVyX05yWldJdFVMX28wYXVDQ0V2YTNoNVBqWU9QVE5LZDZuRm1pNFZCdXFBSGNBSmp2NHdySXVrOVJVTVpaYjFTNWFvbGFNYVZn?oc=5",
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MRndXa1Rib1A3UVEyT2VfRWpXY3h4cHh3c2RrWGJVNE92R2NyQ00td2NySEd2UkNUOV9sUHJRUjgzYzNWUDE0X2xaSFR0UndSRGZqODc5T1luU29MbTJaVE9NTHZpQ2tqcHM1eVFKWG8?oc=5",
+        "https://loyal.ai/puli1.5",
+        "https://www.qbitai.com/2026/12/519324.html",
+        "https://www.qbitai.com/2026/12/519301.html",
+        "https://www.ithome.com/1/047/239.htm",
+        "https://www.ithome.com/1/047/237.htm",
+        "https://www.ithome.com/1/047/236.htm"
+      ],
+      "sources": [
+        "Google News AI",
+        "Hacker News",
+        "IT之家",
+        "MarkTechPost",
+        "Simon Willison",
+        "量子位"
+      ],
+      "source_count": 6,
+      "score_max": 70,
+      "continued_from": null,
+      "first_seen": "2026-12-25",
+      "latest_published_at": "2026-12-25T03:04+08:00"
+    },
+    {
+      "id": "eff1d0d2ea5",
+      "title_zh": "AI领域其他新闻和观点",
+      "digest_zh": "用户现在可以要求他们偏好的 AI 助手在 Things 中创建待办事项、组织项目和安排日程。",
+      "representative_id": "ff1d0d2ea5",
+      "member_ids": [
+        "ff1d0d2ea5",
+        "57130c0483"
+      ],
+      "member_urls": [
+        "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/"
+      ],
+      "sources": [
+        "TechCrunch AI",
+        "The Decoder"
+      ],
+      "source_count": 2,
+      "score_max": 35,
+      "continued_from": null,
+      "first_seen": "2026-12-25",
+      "latest_published_at": "2026-12-24T23:00+08:00"
+    }
+  ]
+}

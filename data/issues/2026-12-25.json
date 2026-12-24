@@ -1,0 +1,35 @@
+{
+  "issue": 93,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-24T19:30:30",
+  "stats": {
+    "collected": 47,
+    "duplicates": 0,
+    "analyzed": 40,
+    "blocked": 7,
+    "selected": 2,
+    "events": 4,
+    "sources": [
+      "The Decoder",
+      "量子位"
+    ]
+  },
+  "lead": {
+    "title": "中国版“AI联合科学家”突破新药结构预测",
+    "paragraph": "今日AI动态聚焦于中国在AI药物研发领域的突破，同时OpenAI呼吁全球监管AI系统，Anthropic的AI代理引发未来工作模式讨论，以及ChatGPT和Codex的新功能。",
+    "highlights": [
+      "7250fe0ac9",
+      "7c6f047990",
+      "887eb3050a",
+      "57130c0483"
+    ]
+  },
+  "headline_ids": [
+    "7250fe0ac9",
+    "7c6f047990",
+    "887eb3050a"
+  ],
+  "briefing_ids": [
+    "57130c0483"
+  ]
+}
