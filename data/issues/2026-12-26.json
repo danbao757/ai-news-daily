@@ -1,0 +1,41 @@
+{
+  "issue": 94,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-25T19:16:57",
+  "stats": {
+    "collected": 37,
+    "duplicates": 0,
+    "analyzed": 29,
+    "blocked": 8,
+    "selected": 0,
+    "events": 1,
+    "sources": [
+      "Google News AI",
+      "Hacker News",
+      "IT之家",
+      "MIT Tech Review",
+      "Simon Willison",
+      "量子位"
+    ]
+  },
+  "lead": {
+    "title": "中国石化发布全旋转近钻头地质导向钻井系统",
+    "paragraph": "中国石化近日发布了一项名为全旋转近钻头地质导向钻井系统的新技术，标志着我国在石油钻井领域的技术进步。同时，范式智能PhanthyMotus模型接入4B端侧Planner Phai-E1，展示了无网环境下的强大规划能力。",
+    "highlights": [
+      "a6b16d1650",
+      "152991c09f"
+    ]
+  },
+  "headline_ids": [
+    "a6b16d1650",
+    "152991c09f",
+    "c00e4c5f02"
+  ],
+  "briefing_ids": [
+    "2c42585982",
+    "11efaa36c2",
+    "c8c84f9757",
+    "d383c390fc",
+    "bc6e3fc9b9"
+  ]
+}

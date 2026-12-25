@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-25T19:16:57",
+  "events": [
+    {
+      "id": "ec00e4c5f02",
+      "title_zh": "AI新闻和观点",
+      "digest_zh": "查尔斯国王在圣诞致辞中警告人工智能可能带来的危险。",
+      "representative_id": "c00e4c5f02",
+      "member_ids": [
+        "c556a47a1d",
+        "d64d3cbf07",
+        "da93cc5019",
+        "dbf268ab2b",
+        "8502acd50c",
+        "c00e4c5f02",
+        "e07cf43e2e",
+        "99611c8289"
+      ],
+      "member_urls": [
+        "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTXZka2s2bnNsMkNuWlBTV2t2SDlkeWZHTmZIMzNLN3pONnVjX2ctOG9HcjFYNnlIWUpxZG1nUC1EQnQydUpQU1ZOMmJNVV9yczJxOEIxZVhUMjVCZklMRk5IUlotd3VISDliV1Q2Sk1UaXlyazVhOVJuUEk0N051YUItRFJtSi1RbGxjQVVkYkFiVUpRd1hWVTlyajIwMkVZbjFFODlaTUtWaFBqLUhncklLbV9UeXJYU1RGdzFyWG9uR1JDME5lb2pKck8?oc=5",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVW5iLUdWZUdueXViWEFUMUJaRFlhZXBIaHdWME5xb1p5cnp1alFkVUM5cmV6MThRbUFJSlB6bW0tTHNNMnppdWRpNFFuOUduY1Z1Ti1SQ3RPQ1ZVaTlfNXBDbEx1SHJDd1hDUkF0WjdubVF1WnBuRmowcW5EMXlZbWxES3NYTFFMalHSAY8BQVVfeXFMTlV5VkMwOTFGSlRhSEhORlB4RzFmTi1jejdzQnJVQkV6VEN6N0I0Q1lHNUVHUXpwbjQxMXJHN2tMdWhScGh2VV9UcHlDS1cxdUxseF9kYTNtYmQ2WEFrMWlRNF8wYzBNWnhkUnJtejJfMTlrX1hRN0FQbjN5WXFURFlUdmFncVBmeGFGbUlxVWM?oc=5",
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KS0ZIXzE1cEJma2U2QTJhUjJiTmNvck1nczQ1UUhHcjNEaUxHTE5xd3NReGt1YmFjc2w2a0gtd2VDa2V2RnRQN1NLZ3h0NjNGUlBWTDE5NkNpZWRiLV93aVg1bjNhNlI5aUxfMnotR21FTUI4eDJzRA?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE56R1RQaWNNV0FjTmtuTEd2VkFIRy1saVBGTlFxUTFMRFV3SDgtUkdWN2hoQmNzWlNqbzJyOWVzVG5FV2V3S0RCMVVwS2lrODNRa0psUjI3SVYwVlNwWndkUWxTZWg5TmtaYzd0YmNFQlM2clUyWkNQLWswWlIxUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYzM5b3lNZDZTYTYySWdPODV1a1VLV3ZzYUI4bE1rMXB2V3plbndiSDVLVHFZM21pbGxCX2lxaE1hNFVzN0w1VTItNHRjUDJwcEVZckEzZjFtWTdXRTZXeTRaV2hwdTdaZ0NzMHlrY1hHVXBLRVl5RUZZaEhUQjhkbGJNaG81RWVCdms4?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRm1OekVScFB4c3RGN25aWS01dU9aZVZfREdqc2g3aWEyQ2pWZDFjbmc0bkJXZDZGTWJETzh5N3BPNW93UXJ1THBNU0piV0RtVmNTUlZmT3JqRnhRbmNROUxtaW1MdkFHbDg0RjA4cE84ODNWNVcwcDVweHFkOXlkN2EtaERMaXFEakpORjBn?oc=5",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxObEhPUWttQ0YxN0ZwcEVNUl91RXUzaDVvSEFZUjBmTmNZQ2ltU3pSTS1LXzIzQXEtX21DZVNUZWZzbmdmSUdfRmVaV1ZSUkNiZW9XQkRvWkFsalZJRVNaOFN2R21tZGlhbHVVRnFzZGRkRGVSQUl1cGJFVk9Ka2IzT0I5V2M5Z1Z4QXc?oc=5"
+      ],
+      "sources": [
+        "Google News AI",
+        "TechCrunch AI"
+      ],
+      "source_count": 2,
+      "score_max": 47,
+      "continued_from": null,
+      "first_seen": "2026-12-26",
+      "latest_published_at": "2026-12-26T02:52+08:00"
+    },
+    {
+      "id": "e11efaa36c2",
+      "title_zh": "AI技术文章和观点",
+      "digest_zh": "展示了一个开源的像素艺术游戏工具包，包含视觉配方、快速Rust游戏引擎、Lua逻辑、一键发布、插件商店，免费使用，无许可模式。AI用于标记游戏是否为克隆，并在社区页面隐藏克隆游戏，以激励独特性。",
+      "representative_id": "11efaa36c2",
+      "member_ids": [
+        "2f7888b380",
+        "b6e88a2398",
+        "4f2ac1f041",
+        "efaadb6b49",
+        "a2c3e55d18",
+        "11efaa36c2",
+        "c09cfb7e94"
+      ],
+      "member_urls": [
+        "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+        "https://docs.inference.coop/",
+        "https://news.ycombinator.com/item?id=51050528",
+        "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+        "https://calif.io/research/airdrop",
+        "https://pixelart.studio/",
+        "https://news.ycombinator.com/item?id=51042923"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "source_count": 1,
+      "score_max": 35,
+      "continued_from": null,
+      "first_seen": "2026-12-26",
+      "latest_published_at": "2026-12-25T23:49+08:00"
+    },
+    {
+      "id": "e152991c09f",
+      "title_zh": "AI领域新闻和观点",
+      "digest_zh": "范式智能发布并开源端侧机器人规划模型Phai-E1，官方称其在无网环境下可逼近GPT-6.3 Astra级机器人规划能力。",
+      "representative_id": "152991c09f",
+      "member_ids": [
+        "a63f6d43c1",
+        "8f8255aa3e",
+        "3590d23df6",
+        "30dc218e53",
+        "152991c09f",
+        "d0141b3d37",
+        "3ce1e1fb6a"
+      ],
+      "member_urls": [
+        "https://www.qbitai.com/2026/12/519501.html",
+        "https://www.qbitai.com/2026/12/519486.html",
+        "https://www.qbitai.com/2026/12/519467.html",
+        "https://www.qbitai.com/2026/12/519436.html",
+        "https://www.qbitai.com/2026/12/519396.html",
+        "https://www.qbitai.com/2026/12/519374.html",
+        "https://www.qbitai.com/2026/12/519354.html"
+      ],
+      "sources": [
+        "量子位"
+      ],
+      "source_count": 1,
+      "score_max": 60,
+      "continued_from": null,
+      "first_seen": "2026-12-26",
+      "latest_published_at": "2026-12-25T15:33+08:00"
+    },
+    {
+      "id": "ea6b16d1650",
+      "title_zh": "其他新闻和观点",
+      "digest_zh": "中国石化经纬公司成功研发全旋转近钻头地质导向钻井系统，实现自主可控的技术路线和产品方案，提升油气藏开发动用潜力，支撑国家能源安全。",
+      "representative_id": "a6b16d1650",
+      "member_ids": [
+        "5238ee8f8c",
+        "a6b16d1650",
+        "360c5098ec"
+      ],
+      "member_urls": [
+        "https://www.ithome.com/1/047/762.htm",
+        "https://www.ithome.com/1/047/756.htm",
+        "https://www.ithome.com/1/047/753.htm"
+      ],
+      "sources": [
+        "IT之家"
+      ],
+      "source_count": 1,
+      "score_max": 65,
+      "continued_from": null,
+      "first_seen": "2026-12-26",
+      "latest_published_at": "2026-12-25T23:25+08:00"
+    }
+  ]
+}
