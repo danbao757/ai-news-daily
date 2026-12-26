@@ -1,0 +1,35 @@
+{
+  "issue": 95,
+  "date": "2026-12-27",
+  "generated_at": "2026-12-26T17:59:10",
+  "stats": {
+    "collected": 41,
+    "duplicates": 0,
+    "analyzed": 37,
+    "blocked": 4,
+    "selected": 1,
+    "events": 3,
+    "sources": [
+      "IT之家",
+      "TechCrunch AI",
+      "The Decoder"
+    ]
+  },
+  "lead": {
+    "title": "AI研究人员因安全担忧离职成趋势",
+    "paragraph": "2026年，AI研究人员因对安全担忧而离职的现象日益普遍。同时，科学家利用碳十四测年技术破解了敦煌藏经洞的百年谜题，AI生成虚假引用的问题也引发关注。",
+    "highlights": [
+      "a812088295",
+      "1d51eae319",
+      "ca68fee5cf"
+    ]
+  },
+  "headline_ids": [
+    "a812088295",
+    "1d51eae319",
+    "ca68fee5cf"
+  ],
+  "briefing_ids": [
+    "462e34af6a"
+  ]
+}
