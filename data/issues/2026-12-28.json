@@ -1,0 +1,43 @@
+{
+  "issue": 96,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-27T18:28:21",
+  "stats": {
+    "collected": 44,
+    "duplicates": 0,
+    "analyzed": 38,
+    "blocked": 6,
+    "selected": 3,
+    "events": 3,
+    "sources": [
+      "Hacker News",
+      "IT之家",
+      "Simon Willison",
+      "TechCrunch AI",
+      "The Decoder"
+    ]
+  },
+  "lead": {
+    "title": "OpenAI证明强BSD猜想",
+    "paragraph": "OpenAI在最新论文中宣布证明了强BSD猜想，这是数学领域的一项重大突破。同时，Anthropic的内部模型7展示了处理复杂问题的能力，而谷歌为Gemini新增了密码分析防护措施，亚太地区网络安全警报也在2026年预计升级。",
+    "highlights": [
+      "b2b7366018",
+      "506c9be76b",
+      "90dd8f206a",
+      "27efa4f483"
+    ]
+  },
+  "headline_ids": [
+    "b2b7366018",
+    "506c9be76b",
+    "90dd8f206a"
+  ],
+  "briefing_ids": [
+    "27efa4f483",
+    "633cd20443",
+    "c131aa7ec7",
+    "6bb11466a1",
+    "af9ca7a55e",
+    "1ac3745ea7"
+  ]
+}

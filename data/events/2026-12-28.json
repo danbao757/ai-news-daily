@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-27T18:28:21",
+  "events": [
+    {
+      "id": "e7ae5d5093d",
+      "title_zh": "DeepMind Gemini密码分析安全措施",
+      "digest_zh": "DeepMind为Gemini提供了专门的密码分析安全措施。",
+      "representative_id": "7ae5d5093d",
+      "member_ids": [
+        "7ae5d5093d",
+        "7ae5d5093d",
+        "90dd8f206a"
+      ],
+      "member_urls": [
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "https://www.ithome.com/1/048/262.htm"
+      ],
+      "sources": [
+        "DeepMind Blog",
+        "Hacker News",
+        "IT之家"
+      ],
+      "source_count": 3,
+      "score_max": 67,
+      "continued_from": null,
+      "first_seen": "2026-12-28",
+      "latest_published_at": "2026-12-27T23:05+08:00"
+    },
+    {
+      "id": "e506c9be76b",
+      "title_zh": "Simon Willison访谈Colin Percival",
+      "digest_zh": "Anthropic的内部模型7能够在不展示推理过程的情况下解决复杂的数学问题，甚至能在少于320个字符内编写攻击代码。该模型的能力使得AI系统更难以监控。",
+      "representative_id": "506c9be76b",
+      "member_ids": [
+        "1f42131e05",
+        "506c9be76b"
+      ],
+      "member_urls": [
+        "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+        "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/"
+      ],
+      "sources": [
+        "Simon Willison",
+        "The Decoder"
+      ],
+      "source_count": 2,
+      "score_max": 67,
+      "continued_from": null,
+      "first_seen": "2026-12-28",
+      "latest_published_at": "2026-12-27T18:05+08:00"
+    },
+    {
+      "id": "ea812088295",
+      "title_zh": "AI技术、观点与新闻",
+      "digest_zh": "OpenAI 宣称证明了强 BSD 猜想，这是数论领域的一个核心难题，其研究成果可能对数学领域产生深远影响。",
+      "representative_id": "b2b7366018",
+      "member_ids": [
+        "b5d6cc4248",
+        "52b431f486",
+        "4e0bc48047",
+        "2b8a3daa8f",
+        "a2c63a5590",
+        "1088c21ad7",
+        "cf5dea56fd",
+        "2b1e9dcd60",
+        "b0857e0a92",
+        "a20f94f399",
+        "75d98a8e50",
+        "ba0afe7b0a",
+        "e8bef90042",
+        "fd3613a15d",
+        "220f9c4503",
+        "25c51348d4",
+        "2439b5d511",
+        "d796101a65",
+        "acd902f271",
+        "ca76c4c363",
+        "026135c386",
+        "0bd361b8b5",
+        "0c47152d6c",
+        "ddf377e7c2",
+        "b2b7366018",
+        "42a317fe84"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+        "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+        "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+        "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+        "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+        "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+        "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZk5SWEFnOWlKREk1ZWd6T3NpcElWRmc5R0hWVTh3czA1OXUxRC12T0tRb3FaMExiOFpjNl8yWlVhR3M2TC10aDdnM3FNM0JVWFFVbi1idm5NM010cmxaaDBYS0diVFBZYWo0b2VsT0dMcVJSTkdxLWVnbUVNTkthVGI5VDJLc2N4ZFlSSDV5QU1RejJyWDJNZUo5Y2JTVk1hbWc?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZFdyZk5OVTZHOGdZcHZpR2syTUV2V1k1d3ZBb2VIYzBWZS14bzJaaHlFSjJLRU00RFlneEJydWpmdUo3WE4wZDFGMURHcWN2bzJzVUR4cnl0NkRCTkp5SHJRdkJwQ1JEUXhCbWZKS3dOaXU4OWdBT1lqSDBHNkpodVJjNHZkTjjSAZsBQVVfeXFMTnBYLXI0Q2pLSktvR1QtR28xYWtlSWp6VFFDdjFvRk9xaURRSGYwYkdGLURRX2VnUVZpVUVWOU9GNUlPeG4ySEhwWXpienhlN3k3V0J2QlFIV1VqX25DenRhSC03OFhrbk9lY3BYNkc0T3N1b2FxZmM2cm9peHhuT0hyVHdUejQyUE91WjlIWnpjdkRfRkdwalR3bk0?oc=5",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxNejBXcF9EVC1ZSGV6RkFsYlNxaEZUUk5ZTFJTX0xHaUJTSGdFaGZTWFIzNEVUcThDN3lCeV82X3MwTExWM1ZCbGJRc0Rpd1NqMS1LOFFZRUktMFlwZ3E5U2J4TGJ4RFRNZktGMF9tb3ZWWlF3VlNKQnU2eV9PY3RDMmhBck1fZE5GR2pjXzF5aw?oc=5",
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzQXlKcTNuNTB2YlhEUnk3UVpxZEFpdGltdWNwTGI0dk9wTEJ1dFIxSjFnSkdmbkpaYWxBVkRKQ3h1aTkyS0NscmVxRmFMbVdmYjdhOC1vdU00U2RGblVQeU8zQ0pYM0p6MVlnTWV0LVJveXpBaFVoRllRY9IBgAFBVV95cUxNejZYX1V1SHVhMmp4NGRpaVg4MlE3YzJvSUNfcEdtRXdXLWgwTUxyNU05RFZzcHM2XzBwcHdIWnN4SWFIVmxDaHdLRFltYjdValZKSEdxVW1CNkV1b3BVNVpvVFp6a3JGUktMVTBPT2QzY3VyM0hhalJMb2JNR3ZmVQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOHhQcUVWVllIbHNwbUpJeVZZQmJIWDE1R1Vuc2FyVlUtY3Y2S2NKdUlRbkxNZlFNWHpyS3RwcVV5aUR1Qzk3ai0xQ2g4aWhrUVdkVm02b0E5UVloNjNYMVNCUl95MU9IeWZtYW9fMTRpVUZfd1FQM0RRcmo1eFFTR0d2RE1Rbm9fOWc?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUTVfaE5Ickt1aXB4bWlhMW43M2ZyeEVoN0lWRnRicVhNYS1SRkt2REN0eHE4SmVjeXBwV01pX3JXWEhtTTZhYzVacC1ReUY2dkVqQUtxbHgxNmNvU3c1R1FqcElxRXpUWlpwS1R0U1I2YWZ2eS04WjR3LUNROE16QkVMU0RpMmJQOGxlcC1VX1lVYS1HWjdTeWN2b0s?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUlVKUTZkSzJRclk2Si0tdGs1RFJvbGVMcEVYWXZoTTFaNEF0dnRfLWh5RHdialZjWGN5cElDcTNWaURia21IOEdON1BSZ2JKOVR2OWx3Zk5nWjUtUXFPZ2NKdWVMOUZ4OUhEczRwLXNuVHJJaVQ4emp5SVVycHhDaktXRkVqZWU0OXU3UWptdzRvQWt4WU5KTmNGR2xtcGZrOWhCWQ?oc=5",
+        "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "https://www.nippon.com/en/articles/-/58275",
+        "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+        "https://www.qbitai.com/2026/12/519794.html",
+        "https://www.qbitai.com/2026/12/519778.html",
+        "https://www.qbitai.com/2026/12/519770.html",
+        "https://www.qbitai.com/2026/12/519757.html",
+        "https://www.ithome.com/1/048/260.htm",
+        "https://www.ithome.com/1/048/264.htm"
+      ],
+      "sources": [
+        "Google News AI",
+        "Hacker News",
+        "IT之家",
+        "MarkTechPost",
+        "TechCrunch AI",
+        "The Decoder",
+        "量子位"
+      ],
+      "source_count": 7,
+      "score_max": 85,
+      "continued_from": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "latest_published_at": "2026-12-28T01:51+08:00"
+    },
+    {
+      "id": "eaf9ca7a55e",
+      "title_zh": "Hacker News问答",
+      "digest_zh": "Hacker News 热帖讨论，关于实现全模态 ASI 的 AI 如何识别房间内的气味，是否需要配备电子鼻设备，以及是否有研究人员正在开发此类技术。",
+      "representative_id": "af9ca7a55e",
+      "member_ids": [
+        "98d6b11e0d",
+        "af9ca7a55e"
+      ],
+      "member_urls": [
+        "https://news.ycombinator.com/item?id=51073954",
+        "https://news.ycombinator.com/item?id=51069669"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "source_count": 1,
+      "score_max": 15,
+      "continued_from": null,
+      "first_seen": "2026-12-28",
+      "latest_published_at": "2026-12-27T22:08+08:00"
+    }
+  ]
+}
