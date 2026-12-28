@@ -1,0 +1,39 @@
+{
+  "issue": 97,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-28T17:43:43",
+  "stats": {
+    "collected": 40,
+    "duplicates": 0,
+    "analyzed": 30,
+    "blocked": 10,
+    "selected": 1,
+    "events": 2,
+    "sources": [
+      "Ars Technica",
+      "Hacker News",
+      "IT之家",
+      "MIT Tech Review",
+      "MarkTechPost",
+      "量子位"
+    ]
+  },
+  "lead": {
+    "title": "腾讯混元发布物理世界智能体 Hypa",
+    "paragraph": "腾讯混元今日发布物理世界智能体 Hypa，标志着通用AI智能体操控机器人能力的重大突破。同时，OpenAI在AI领域取得新进展，连发8篇论文，宣称解决了一项千禧年难题。",
+    "highlights": [
+      "748e41c611",
+      "a2b15a690e"
+    ]
+  },
+  "headline_ids": [
+    "748e41c611",
+    "a2b15a690e",
+    "535832d711"
+  ],
+  "briefing_ids": [
+    "aea31ecc2c",
+    "9077f78836",
+    "159ea79d88"
+  ]
+}

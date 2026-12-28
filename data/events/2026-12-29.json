@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-28T17:43:43",
+  "events": [
+    {
+      "id": "e38b8cab0f6",
+      "title_zh": "AI技术、观点与新闻",
+      "digest_zh": "",
+      "representative_id": "38b8cab0f6",
+      "member_ids": [
+        "8e170930ce",
+        "535832d711",
+        "039c7b1f48",
+        "c427b2248f",
+        "38b8cab0f6",
+        "d169c5d3a4",
+        "88a399ad61",
+        "5801d1e73e",
+        "bf0f4a7db3",
+        "de60e71aa2"
+      ],
+      "member_urls": [
+        "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpVmFIZGtYTTVTVDJFclVJOGN2U3ZQZmpFcFVGVUQzdkowdHFSN0g4NFlVYmdzckRtRTZIUGhpQ0k2ZUQ2dDFOR25HZVBSSW1uQ2VGcEpSc0VHM084OENKQjJ2QjBTQ3BSRTVFX1BHbHJabDNQTUFQUm9neHZEZw?oc=5",
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE9yc28zRU1yTFpEM004eUdRMnZwZTJ5dERiSE05LWxGeDE4M2h6VzBlWGNKWUZLQlU2bW03REhzN0FJb1kwQ1d6UW5ZbFZyTE9NMnlScFFYQ1FPOVZnckh5NnNJaEdBUk1BS000dXh2MHhMZw?oc=5",
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE1KbjJqcHU3cWpXRUY2WmhUcW9rTlk4QW1KY0FoQzE3a2VYdlNyVXBXTmVoMFktTnZSY2huZjA3SG8tZU9rMWNORzNnZFE5QUUxMF9CVlhaeEptUGRnTk9SYUR2RVZDd0tDa2dLdTFrb29fZw?oc=5",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXprekNNWkZGRC1WcXVqY0lkY2FXMkpaWW5VenNaTGlIMXFMenlmWWpLRGVrZ2FhREtPeEJheGdjejRxd2VSMHBoaTRjOWN6bkpVS2V6cVNLVVI4QS14Yk85ejhOQmtRdHk5OEphNlAxMUdxR01wWG4wY29IUVBUUUswUjhJMTZ0MkxmLVRlRkk5ZXVISDgwZGNGUVpkZl9TcGlhVGlGMl9HRDhxNnN6dW1qSGxkVWVYRkc5N2dsYk4taVk?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTzN5ZHhmWXl2SHZMbllOS2JFc2VzZWVJRUYtSGZQSTlNNkx4WWhjd19TUGJyYU9uaFZsa1BqU0pMbWQtQ3lESTNocUNTQWp5eDVaMV9kNGFRdXhJQ1dIM015cWJscjJkc1pGWVpmYUl4Qk1vNE9aU280TnpvSjFWeDZYT0QyYlV3ZFJYd0JCcWY?oc=5",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaUl1MzR0bU1TZFZ3SVRGUjhDbWNSOVlrTmNqbnFWaFlXSEZDdURmX0pPLUtIWVYxdlFmQVl5X3Boc295VzJIc1VqZS16ZTBBTlVjNXNUazJ0OThCLWhtQVpjMGNwY1B1VnRIbkpERnVpVkJOVjhOcVA2UjNOLUhmVGdYRlB1UUtqTl95VVl1VlNKazdQUE9XSGJDbnVCNzRoWEJVcVNaOTBLdG9hUGlQNVVXd1NxclpUR29ENERuRTlGOGZLQUE?oc=5",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSDkzOF9QenV2N1lTY1hzS3ZqOEFBLTRVVndMWTViRzIyeldQMVlIVXdvUkJXRVphMVY5T29Ja3A2TXlFbWM1QU5RRDZVTDZrUEdKZDJiU3lXNjZaUHlpRnpaTzBlRzktaFlhYmtEamxYUEltLW1xM2c1Y3NLdW9fbTdId0VrNmlwb0l3UzhSUXRvRGpLWnJmNVpRSnF1VHpJVVhtODlmSEpLcllkelpVLW45TXhzVW1SZ3lheXlGYlA1MXc?oc=5",
+        "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off"
+      ],
+      "sources": [
+        "Ars Technica",
+        "Google News AI",
+        "Hacker News",
+        "TechCrunch AI"
+      ],
+      "source_count": 4,
+      "score_max": 40,
+      "continued_from": null,
+      "first_seen": "2026-12-29",
+      "latest_published_at": "2026-12-29T01:32+08:00"
+    },
+    {
+      "id": "eaea31ecc2c",
+      "title_zh": "AI技术解读与比较",
+      "digest_zh": "MCP（模型上下文协议）是一个开放标准，将AI应用与工具和数据连接起来。将系统封装一次作为MCP服务器，任何支持MCP的AI应用都可以使用它。",
+      "representative_id": "aea31ecc2c",
+      "member_ids": [
+        "aea31ecc2c",
+        "ad0480fa3f",
+        "5f555cb43c"
+      ],
+      "member_urls": [
+        "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+        "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+        "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/"
+      ],
+      "sources": [
+        "MarkTechPost"
+      ],
+      "source_count": 1,
+      "score_max": 40,
+      "continued_from": null,
+      "first_seen": "2026-12-29",
+      "latest_published_at": "2026-12-29T00:51+08:00"
+    },
+    {
+      "id": "e9077f78836",
+      "title_zh": "AI相关观点与讨论",
+      "digest_zh": "Hacker News 上的一篇热门帖子指出，最近一周该网站首页充斥着负面情绪，许多人因担心职业前景而感到疲惫和绝望，认为人工智能是人类最糟糕的发明，开源软件已破裂，甚至有人为编码的“葬礼”哀悼。",
+      "representative_id": "9077f78836",
+      "member_ids": [
+        "a7b7571bad",
+        "9077f78836",
+        "5582e3c498",
+        "fc4b1a397a",
+        "b5ded3646b",
+        "d026d5f2b1",
+        "0d236e150e",
+        "8c2938359d"
+      ],
+      "member_urls": [
+        "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+        "https://news.ycombinator.com/item?id=51089986",
+        "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
+        "https://somebodygpt.com/",
+        "https://twitter.com/centendwiz/status/2137249654743941211",
+        "https://news.ycombinator.com/item?id=51083345",
+        "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+        "https://twitter.com/mgrczyk/status/2136614860826067238"
+      ],
+      "sources": [
+        "Gary Marcus",
+        "Hacker News"
+      ],
+      "source_count": 2,
+      "score_max": 35,
+      "continued_from": null,
+      "first_seen": "2026-12-29",
+      "latest_published_at": "2026-12-29T00:29+08:00"
+    },
+    {
+      "id": "e462e34af6a",
+      "title_zh": "AI模型更新与性能提升",
+      "digest_zh": "OpenAI宣称完整证明了BSD猜想，解题范围超原版要求，并发表了8篇相关论文。",
+      "representative_id": "a2b15a690e",
+      "member_ids": [
+        "ed6f122995",
+        "1eb4b7be23",
+        "256f11e8a4",
+        "0afbe81ea1",
+        "a2b15a690e"
+      ],
+      "member_urls": [
+        "https://www.qbitai.com/2026/12/519915.html",
+        "https://www.qbitai.com/2026/12/519893.html",
+        "https://www.qbitai.com/2026/12/519897.html",
+        "https://www.qbitai.com/2026/12/519889.html",
+        "https://www.qbitai.com/2026/12/519877.html"
+      ],
+      "sources": [
+        "量子位"
+      ],
+      "source_count": 1,
+      "score_max": 60,
+      "continued_from": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "latest_published_at": "2026-12-28T15:02+08:00"
+    },
+    {
+      "id": "e748e41c611",
+      "title_zh": "科技产品发布与展示",
+      "digest_zh": "腾讯混元发布物理世界智能体 Hypa，基于 Hy4 基座模型训练出 Hy4-Hypa 模型，通过五个基础接口实现对机器人的操控。",
+      "representative_id": "748e41c611",
+      "member_ids": [
+        "9f9cea2f31",
+        "748e41c611",
+        "14802772df"
+      ],
+      "member_urls": [
+        "https://www.ithome.com/1/048/808.htm",
+        "https://www.ithome.com/1/048/787.htm",
+        "https://www.ithome.com/1/048/785.htm"
+      ],
+      "sources": [
+        "IT之家"
+      ],
+      "source_count": 1,
+      "score_max": 70,
+      "continued_from": null,
+      "first_seen": "2026-12-29",
+      "latest_published_at": "2026-12-28T23:15+08:00"
+    }
+  ]
+}
