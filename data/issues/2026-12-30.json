@@ -1,0 +1,36 @@
+{
+  "issue": 98,
+  "date": "2026-12-30",
+  "generated_at": "2026-12-29T16:07:16",
+  "stats": {
+    "collected": 44,
+    "duplicates": 2,
+    "analyzed": 39,
+    "blocked": 3,
+    "selected": 1,
+    "events": 3,
+    "sources": [
+      "Hacker News",
+      "IT之家",
+      "TechCrunch AI",
+      "The Decoder"
+    ]
+  },
+  "lead": {
+    "title": "字节跳动发布SeedWorld世界模型",
+    "paragraph": "今日，字节跳动发布SeedWorld世界模型，该模型支持4D场景构建、子弹时间及多视角生成，标志着AI在场景模拟和视觉效果上的新突破。同时，比亚迪腾势Z宣布量产规格，成为国内五大赛道的新王，预示着电动超跑时代的到来。",
+    "highlights": [
+      "b7d436d750",
+      "631c7d9601"
+    ]
+  },
+  "headline_ids": [
+    "b7d436d750",
+    "631c7d9601",
+    "9986548295"
+  ],
+  "briefing_ids": [
+    "89a3a6fec9",
+    "267d9a2daf"
+  ]
+}

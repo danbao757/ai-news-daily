@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-29T16:07:16",
+  "events": [
+    {
+      "id": "eb7d436d750",
+      "title_zh": "AI技术发展与观点",
+      "digest_zh": "字节跳动发布 SeedWorld 世界模型，支持 4D 场景构建、子弹时间及多视角生成，提供丰富的交互和创作体验。",
+      "representative_id": "b7d436d750",
+      "member_ids": [
+        "4cbadad64a",
+        "b64400086d",
+        "9607c7caf4",
+        "dbeef7effb",
+        "a5afb46d36",
+        "c7432ebaf2",
+        "d5b41dcab2",
+        "f32e813b61",
+        "4079601c7c",
+        "739ad02d49",
+        "b7d436d750"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+        "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+        "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+        "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+        "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0J5ZjQ3T3puRkJtYlNuYVBMVU4xY0hxdjBDX1E5ZWNrbGxibFg5ckVhMGctVUpUZW1TMXhfQjRhdEtSRmVZcG5yLTBLX1VNbHNmMTVTVndadmpSeWtHSkJCYVNkWWt0aFM5RWg4R1I0THNtRjgzbjY0NkZMcU9zVHktSkxwcTRfTlh6VDVGUGxHNDJjWlFERFctTk5uQU0xS1c4NjhSY0xzVGtEaFlVV3pyVWdNb19rSnk5a01Xd00?oc=5",
+        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "https://www.qbitai.com/2026/12/520014.html",
+        "https://www.ithome.com/1/049/429.htm"
+      ],
+      "sources": [
+        "Google News AI",
+        "Hacker News",
+        "IT之家",
+        "MarkTechPost",
+        "TechCrunch AI",
+        "The Decoder",
+        "量子位"
+      ],
+      "source_count": 7,
+      "score_max": 70,
+      "continued_from": null,
+      "first_seen": "2026-12-30",
+      "latest_published_at": "2026-12-29T23:15+08:00"
+    },
+    {
+      "id": "e9986548295",
+      "title_zh": "AI数据与安全事件",
+      "digest_zh": "Anthropic 因秘密测试模块 'Umber Finch' 引发争议，正在删除收集的数据。该公司表示，添加到 Claude Desktop 的代码仅影响不到 10% 的个人账户，并承诺将进行更严格的内部审查以恢复用户信任。",
+      "representative_id": "9986548295",
+      "member_ids": [
+        "9986548295",
+        "7d7e85c9c6",
+        "711573dcb6"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+        "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+        "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      ],
+      "sources": [
+        "Hacker News",
+        "The Decoder"
+      ],
+      "source_count": 2,
+      "score_max": 45,
+      "continued_from": null,
+      "first_seen": "2026-12-30",
+      "latest_published_at": "2026-12-29T22:02+08:00"
+    },
+    {
+      "id": "e631c7d9601",
+      "title_zh": "科技新闻与观点",
+      "digest_zh": "比亚迪腾势 Z 以 6 分 50 秒 964 的成绩刷新了量产电车纽北圈速第一，并在国内五大赛道全部登顶，展示了其强大的电动超跑性能。",
+      "representative_id": "631c7d9601",
+      "member_ids": [
+        "f7fab74bd7",
+        "4578982f5d",
+        "d1fd86929d",
+        "7ff74272dd",
+        "7a073fb0d1",
+        "4ec6043d89",
+        "397c5fb6e0",
+        "4bcf1cea81",
+        "39509ee28d",
+        "2a58ca4cbe",
+        "095c026fb5",
+        "1ee79bd6ff",
+        "d6cac1181b",
+        "cd103dbeb6",
+        "24ef65fa53",
+        "f221a9abf2",
+        "1cccb1e64b",
+        "a30b0b6778",
+        "bee700bd2f",
+        "631c7d9601",
+        "ea94ab9886",
+        "c2393ff847",
+        "7a4da5be69"
+      ],
+      "member_urls": [
+        "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+        "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+        "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+        "https://www.youtube.com/watch?v=I0FtrWmzwQg",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWFBUmtNY2NYckZQMUFsbUR6TXFMQy1EYUJ5R0Jnb2FzZl9GdkJQbEdKRFNOUWptT1B0azhaZElmYkVUempVNURaVUQ1YThqQkFMbDNVS2RuWEs2NzBPU0NDTmxONndaekdJNWlldi1CVlFJQkZiV0l2V0o2VnRTVk50MzNmRHhSY2hVbGozc3l1a3ZLaUZhZ0pFVmpzTEIyV2xRQ1A0SThXLUpC?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVEpWdjAxOXFncXlYTjRueWVHaU8zTF9DR3IyWHg2ZWFOTkxQUEtacnBDODNPTG9hYmI0ajZCSlMzdmpndkFUeEd3S3pHNTl1YnYycnJnSmw0c0FsZE5Db3RNN1JxRGROMW9RMHJWTVZUemZBTDI2NHc4M0RBb3hnU3VPcGQ5Q1hvWVlIc2QzLUgxekdvTGxlbQ?oc=5",
+        "https://www.youtube.com/shorts/G-b0y9UmtNA",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRkJWU1h2S21zSXVwMjdHakptSTU5Rnk2VEN6Vzhab0o2Z05pb21Ya0lpZkEzdy03dzk1NjFHQVlULUxzXzQ2WGVSYmxuTFA1S3VwNnN1bnFlYmc5aHRwSXlNUllxV21YaUlmRTh3eHprOXRuaEJaUVk3SG5DZkhSbW8yNXo4Mmo3TDlFckM1YWE4SHhXT0ktSjVXMGU2Z3NmM19WS1FnRzc0dUhIU01xYXlQTmk?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWFJVWY5OGxNUGdDcU5lbWFOVHFTUUJYTktXY0J6emtOS0FSRDJ0aEZyNnpzb2ZfTDFKUy12Z2RDOWUtbVZtbjhzTnJNcGJXdlhuV05BT3doMkg4V3NjenJ1cXVocnZTTGd3UXR4NEh4X3NyeHVKd184UTZwRURiX0k3dVRVS0M3eDJkMWpPU2xneTJTUFVkN0FkU1FGbzRvM3NST2xuYTlveE0z?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkJrYVlPQUNjR2l2NDhIZUxTczhzT1VfdVBPbmVDWXUxMHROQndDQTdkOTFILUctSTlRckc2YVZlOUVPMWtDMERXSmdvOWZyVFlQMlNWN1RZN3ViMnZHRzhFSl8tbGNNUjFtekFHalJZMmoxUzVKNjEyUUh1REJzYmFGOV9saGdQMG96MFlPU2xoSnk2SGc4VEJQVDd0bm1tY2FfTEJTYzBScXg2WTBrVA?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZExsVDQzVC1ZM1lvQmdhU25QblNHWGlpalA5bG8yaGl3d0xhNkpLRUFnTGR6bHlxX0gyZnJ2UER1TDhwYnRJSjJNWkZXZzZxVkdRVlpIZXdSTEItcHhNU0xtUHdnOU9uWXRpNG9TdTVIaU9BMmx1VjNWeDZqajdzclpXMVVKck1oZTBGeDk5MHlnYXdUcWRGeURwSTByT3ZqbFY5dV9qSQ?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanZPZnRSdzdZWGNXVk9oMlJJLXpWeUlWVlFkQ2tGdlVuSldUajlEa3ZMeEVpdmhFV0V0bVhuLTAyNGEyV1pyUG93OXFLSWd1THdXQmxKV0RIN2NJYzRTd3l6OElxREpwcVJMTTFFSi1Lc0Fha0lkNENRVnlnMnpVQjc1T1FKbXRiMUYxdG5yNm5YNlNJako4?oc=5",
+        "https://news.ycombinator.com/item?id=51103021",
+        "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+        "https://www.qbitai.com/2026/12/520025.html",
+        "https://www.qbitai.com/2026/12/519988.html",
+        "https://www.qbitai.com/2026/12/519999.html",
+        "https://www.ithome.com/1/049/436.htm",
+        "https://www.ithome.com/1/049/434.htm",
+        "https://www.ithome.com/1/049/433.htm",
+        "https://www.ithome.com/1/049/430.htm",
+        "https://www.ithome.com/1/049/428.htm"
+      ],
+      "sources": [
+        "Google News AI",
+        "Hacker News",
+        "IT之家",
+        "MIT Tech Review",
+        "MarkTechPost",
+        "YT Matt Wolfe",
+        "量子位"
+      ],
+      "source_count": 7,
+      "score_max": 67,
+      "continued_from": null,
+      "first_seen": "2026-12-30",
+      "latest_published_at": "2026-12-29T23:57+08:00"
+    }
+  ]
+}
