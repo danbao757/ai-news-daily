@@ -1,0 +1,35 @@
+{
+  "issue": 99,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-30T23:34:07",
+  "stats": {
+    "collected": 43,
+    "duplicates": 2,
+    "analyzed": 32,
+    "blocked": 9,
+    "selected": 1,
+    "events": 2,
+    "sources": [
+      "Simon Willison",
+      "The Decoder",
+      "量子位"
+    ]
+  },
+  "lead": {
+    "title": "阿里发布Qwen-Audio-4，语音合成登顶全球第一",
+    "paragraph": "今日，阿里发布新一代语音模型Qwen-Audio-4，其语音合成能力登顶全球第一。同时，字节跳动推出SeedWorld，一款用于创建交互式4D世界的可编程模型，以及阿里发布Qwen-Image-3.5，保留编辑后图像细节。",
+    "highlights": [
+      "caf683e0e7",
+      "932ab6afe6",
+      "d51c6d4f28"
+    ]
+  },
+  "headline_ids": [
+    "caf683e0e7",
+    "932ab6afe6",
+    "d51c6d4f28"
+  ],
+  "briefing_ids": [
+    "03a6920f74"
+  ]
+}
