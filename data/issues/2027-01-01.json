@@ -1,0 +1,39 @@
+{
+  "issue": 100,
+  "date": "2027-01-01",
+  "generated_at": "2026-12-31T20:30:28",
+  "stats": {
+    "collected": 38,
+    "duplicates": 0,
+    "analyzed": 31,
+    "blocked": 7,
+    "selected": 1,
+    "events": 1,
+    "sources": [
+      "Google News AI",
+      "MarkTechPost",
+      "TechCrunch AI",
+      "量子位"
+    ]
+  },
+  "lead": {
+    "title": "阿里Qwen发布Qwen-Audio-4实时语音模型",
+    "paragraph": "今日AI动态聚焦于阿里Qwen发布的新实时语音模型Qwen-Audio-4，以及量子位在零样本泛化任务上的突破。同时，CMU的Latent Space Programming在Physics-IQ上的表现显著提升，而MarkTechPost对比了15款代理工具的价格差异。",
+    "highlights": [
+      "e065e7e5da",
+      "12ae03b2b9",
+      "7ac4dc6571",
+      "00784b501b"
+    ]
+  },
+  "headline_ids": [
+    "e065e7e5da",
+    "12ae03b2b9",
+    "7ac4dc6571"
+  ],
+  "briefing_ids": [
+    "00784b501b",
+    "787488f77b",
+    "7b34bb2f8a"
+  ]
+}
