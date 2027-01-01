@@ -1,0 +1,49 @@
+{
+  "issue": 101,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-01T16:11:16",
+  "stats": {
+    "collected": 38,
+    "duplicates": 3,
+    "analyzed": 30,
+    "blocked": 5,
+    "selected": 2,
+    "events": 0,
+    "sources": [
+      "Ars Technica",
+      "Google News AI",
+      "Hacker News",
+      "IT之家",
+      "MIT Tech Review",
+      "MarkTechPost",
+      "Simon Willison",
+      "The Decoder"
+    ]
+  },
+  "lead": {
+    "title": "SpaceX发布Grok 5模型",
+    "paragraph": "今日AI动态中，SpaceX发布了新的Grok 5模型，同时AI辅助攻击激增，网络安全行业面临挑战。OpenAI的桌面应用程序在用户关闭隐私设置后仍发送本地代码，引发隐私担忧。此外，River-1 AI以低硬件成本实现高效训练，Physical AI迎来重要一年但出现放缓信号。",
+    "highlights": [
+      "3c8da843a2",
+      "3dab52fa0f",
+      "c425ac571b",
+      "2fb550db40",
+      "b9e991443f"
+    ]
+  },
+  "headline_ids": [
+    "3c8da843a2",
+    "3dab52fa0f",
+    "c425ac571b"
+  ],
+  "briefing_ids": [
+    "2fb550db40",
+    "b9e991443f",
+    "687c39cdfd",
+    "0b41c112bc",
+    "7a23820b6d",
+    "83aeed23ff",
+    "c530fce9a4",
+    "e4da0e864a"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-01T16:11:16",
+  "events": [
+    {
+      "id": "e3c8da843a2",
+      "title_zh": "Simon Willison发布unkernel项目",
+      "digest_zh": "SpaceX发布Grok 5模型，在内部基准测试中表现优异，性能超越所有公开可用模型，接近OpenAI和Anthropic的最佳模型。",
+      "representative_id": "3c8da843a2",
+      "member_ids": [
+        "7e12399281",
+        "3c8da843a2"
+      ],
+      "member_urls": [
+        "https://simonwillison.net/2026/Dec/31/unkernel/",
+        "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+      ],
+      "sources": [
+        "Simon Willison"
+      ],
+      "source_count": 1,
+      "score_max": 70,
+      "continued_from": null,
+      "first_seen": "2027-01-02",
+      "latest_published_at": "2027-01-01T07:47+08:00"
+    },
+    {
+      "id": "e02e2464137",
+      "title_zh": "River AI实现高效AI训练尝试",
+      "digest_zh": "SpaceXSI推出Grok 5作为其平台上的新旗舰AI模型，用于编码、工程和知识工作。独立测试显示其性能优于前代，但OpenAI和Anthropic仍领先。",
+      "representative_id": "02e2464137",
+      "member_ids": [
+        "2fb550db40",
+        "02e2464137"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+        "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+      ],
+      "sources": [
+        "The Decoder"
+      ],
+      "source_count": 1,
+      "score_max": 45,
+      "continued_from": null,
+      "first_seen": "2027-01-02",
+      "latest_published_at": "2027-01-02T00:01+08:00"
+    },
+    {
+      "id": "ec425ac571b",
+      "title_zh": "OpenAI和Anthropic数据泄露事件",
+      "digest_zh": "OpenAI 的桌面应用程序在用户关闭隐私设置后仍然向服务器发送本地代码和项目文件，尽管用户明确关闭了分析功能。OpenAI 已禁用此功能。",
+      "representative_id": "c425ac571b",
+      "member_ids": [
+        "c425ac571b",
+        "dc3b2e8f67"
+      ],
+      "member_urls": [
+        "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+        "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+      ],
+      "sources": [
+        "The Decoder"
+      ],
+      "source_count": 1,
+      "score_max": 60,
+      "continued_from": null,
+      "first_seen": "2027-01-02",
+      "latest_published_at": "2027-01-01T17:01+08:00"
+    },
+    {
+      "id": "e0b41c112bc",
+      "title_zh": "Sabi发布Nimbus-1芯片",
+      "digest_zh": "蒸馏攻击通过未经授权的方式复制人工智能模型的能力。攻击者发送大量提示，保存答案并在其上训练一个竞争对手模型。本文解释了其工作原理、已报告的攻击规模以及防御措施失效的地方。",
+      "representative_id": "0b41c112bc",
+      "member_ids": [
+        "9395be85b5",
+        "0b41c112bc"
+      ],
+      "member_urls": [
+        "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+        "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/"
+      ],
+      "sources": [
+        "MarkTechPost"
+      ],
+      "source_count": 1,
+      "score_max": 37,
+      "continued_from": null,
+      "first_seen": "2027-01-02",
+      "latest_published_at": "2027-01-01T21:30+08:00"
+    },
+    {
+      "id": "e687c39cdfd",
+      "title_zh": "AI相关观点与预测",
+      "digest_zh": "中国提议一项法律以遏制失控的AI模型，此举提升了与美国达成安全协议的希望。",
+      "representative_id": "687c39cdfd",
+      "member_ids": [
+        "4712bae1cd",
+        "94da74c8ff",
+        "25da670e4a",
+        "639af5553b",
+        "687c39cdfd",
+        "e1b89d5bda",
+        "62be8a84d8"
+      ],
+      "member_urls": [
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdEVUUGRhck91eWY3M2F2OXJmcHA5UlRSTC1iNVd4cGhfTEhaVTdtbjV0UDV1YXFxbmZiaEZZS29FWjdtaTIybm9zTlBFTTUycjdhN0Q3cVpQdHZEWl9KanVyNVAxUlE2S0h5NzdoQmdtNTRTMUt2dlFDSks4a1NacWhVcHJUdXE4eDRQTWRNdExQV05uY3ROMGo5TTFlTzhPaVlweXVFTnI?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcEZEVXppRkFudDVTSkQwSEdYOWJLMXlGRmg0aG40bHRZQlBUdUFpTlBzdGxUaThtRmp6Nkl3Z2UwLW9sMFExcEN6WXdzZ0Y1NmlRZV9PdF9BVFpOOFZVTTZ4TTFFRE1hVnZjQl9Ma1M0azhFNE9zemI1SHdrOWJuOTNQb0pLMEJ5elRRMVhka1ZmZEV4NEF4YXJONGZlVVlUUm8tQjR2NFNEalFCbTYxM25palA?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUEp5WmFMRWhzWGhMaUd3OUhZRjNybmhycU5yMHY2QzNaZ1VhV1dvYzU5QW5mU1UtSmpsLUFJRHlCMEp2dUg4YkpNQjlkYjRlRXRFeHN6RkgwUFdBczVjTHZ5VHpvM0g3dUVhTnFfOUhQa29JSW1EZE9kR2NHcHhSbkVfNjBPZGFyNGN1bV8tZHc1WHlPWENaaUw3U29wWkUtT1hvVndscUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRTZSbTdvYTRQMXhrUkRLU2JSYXZGSE5mZE1LMnBZOTFFX2N4N2lyZzNIV3BOMTl0Xy1rcGtTWTE4RTlfN181eGNtSnV4aDl3amM1U2VSQlJoUm0waVZNbkJEai05bUFOSkYzdENhMThwTE9lamh0YmJEdERLZDFJTncwME9ZcTA3ajhqMjVPVllLX3ZRNTdGTmpoNHZlSjQ3SDgzWHFUTVpjbnQzVFVSWTA1LUNWd1FHMUE?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTjN3SFR5Q3plRzdKd281LXBzdGNCeTBza2NhdTZFQlQxXzlqZnZ2ZnZTMFBENU5GMm5Xa0JDaFVqb25Kd1M0TWE1VjdIdjF4eWdKc2syQ0lTQnNXOTN5cXpxTW5SdTEwQVgxLWhVUVJVLXJ2YkVzM2dkUFIwbUZRYWk5RHZERGV4cDZCNlZENEhmbFpRRHM3cUFheHI1T0FOd0IzSw?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNcjVTaVI3QlE3WGNRbUgwT2o4OUFXWC03c0szVHBlMFBKcjA2cW1VZ3dnTVJpekpzQzJtMjZKTGdWN3F0NjZtMTlGTXBPSHJLT0liRGNKM2xySVdTOEdyOGlYLVowTjdwbl9GMXhwLUVQTmtIaEozeEFaNnA3UTF4MWJVQ1BGQlA0bE9HT0V3MDV5anJqeTN6RGdwak16UQ?oc=5"
+      ],
+      "sources": [
+        "Google News AI"
+      ],
+      "source_count": 1,
+      "score_max": 40,
+      "continued_from": null,
+      "first_seen": "2027-01-02",
+      "latest_published_at": "2027-01-02T00:00+08:00"
+    },
+    {
+      "id": "e83aeed23ff",
+      "title_zh": "AI相关讨论与新闻",
+      "digest_zh": "开发者Henry Getz分享了一个名为PhotoBomb3D的项目，该项目利用AI将图像打印并折叠成3D立方体。",
+      "representative_id": "83aeed23ff",
+      "member_ids": [
+        "a4b09ac8ea",
+        "32cc0a7aa8",
+        "83aeed23ff",
+        "6d0ff1f307",
+        "7096ae37df",
+        "fa35ced1d3",
+        "339c32c64d"
+      ],
+      "member_urls": [
+        "https://news.ycombinator.com/item?id=51146328",
+        "https://github.com/openai/codex/issues/71902",
+        "https://henrygetz.github.io/PhotoBomb3D/",
+        "https://news.ycombinator.com/item?id=51142125",
+        "https://pathguided.com/reports/workhorses",
+        "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+      ],
+      "sources": [
+        "Hacker News"
+      ],
+      "source_count": 1,
+      "score_max": 32,
+      "continued_from": null,
+      "first_seen": "2027-01-02",
+      "latest_published_at": "2027-01-01T21:04+08:00"
+    },
+    {
+      "id": "e3dab52fa0f",
+      "title_zh": "科技新闻与观点",
+      "digest_zh": "AI辅助的网络攻击激增，导致网络安全事件响应团队满负荷，近三分之二从业者称所在组织缺少预防和排查安全问题所需的人手，影响网络安全事件响应能力。",
+      "representative_id": "3dab52fa0f",
+      "member_ids": [
+        "a0deea2d30",
+        "adfccc3b29",
+        "b5cd824808",
+        "3dab52fa0f"
+      ],
+      "member_urls": [
+        "https://www.ithome.com/1/050/845.htm",
+        "https://www.ithome.com/1/050/843.htm",
+        "https://www.ithome.com/1/050/841.htm",
+        "https://www.ithome.com/1/050/840.htm"
+      ],
+      "sources": [
+        "IT之家"
+      ],
+      "source_count": 1,
+      "score_max": 62,
+      "continued_from": null,
+      "first_seen": "2027-01-02",
+      "latest_published_at": "2027-01-01T23:44+08:00"
+    }
+  ]
+}
